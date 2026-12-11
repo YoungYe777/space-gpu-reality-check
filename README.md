@@ -2,7 +2,7 @@
 
 **DSCI 510 course project, Fall 2026.** A data check of the "orbital data center" thesis from the Dwarkesh Podcast episode with Elon Musk (February 2026).
 
-**Start here:** [final report (PDF)](report/report.pdf) · [report as Markdown](report/report.md) · [walk-through notebook](notebooks/demo.ipynb) · [every number in the report](results/summary.json)
+**Start here:** [walk-through notebook](notebooks/demo.ipynb) · [every number in the report](results/summary.json)
 
 The thesis says AI compute will move to orbit because a solar panel makes about five times more power in space, because space needs no batteries, and because SpaceX will soon launch about 10,000 times a year. This project tests those three numbers with public data fetched through Internet APIs: ten years of daily solar radiation for 11 ground sites (five sunny deserts and six real data-center locations) from Open-Meteo, cross-checked against NASA POWER, and every SpaceX launch since 2010 from Launch Library 2. Python with `requests`, pandas and NumPy does the acquisition, cleaning and analysis. A small PyTorch component, a Streamlit app and a test suite are included.
 
@@ -38,7 +38,7 @@ cd space-gpu-reality-check
 uv sync                                   # install the pinned dependencies from uv.lock
 uv run pytest -q                          # tests on small synthetic inputs
 uv run python -m src.build                # data/raw -> data/processed, figures/, results/summary.json
-uv run python -m src.report               # fill report/report.md and this README from summary.json
+uv run python -m src.report               # fill this README's numbers from summary.json
 uv run streamlit run app.py               # the app, at http://localhost:8501
 uv run jupyter lab notebooks/demo.ipynb   # the walk-through notebook
 ```
@@ -47,7 +47,6 @@ Without uv: `python -m venv .venv && source .venv/bin/activate && pip install -r
 
 - **No network is needed for the build.** It reads the cached responses in `data/raw/` and takes a few seconds. To download a file again, delete it and run `uv run python -m src.api` (Launch Library allows only 15 requests per hour). Only the app's "any latitude / longitude" mode makes a live request.
 - **PyTorch is optional.** Without it the build skips the PyTorch step and everything else still runs.
-- **The PDF** is made by `bash report/make_pdf.sh`: pandoc with a LaTeX engine if one is installed, otherwise pandoc to one HTML file and headless Chrome to PDF.
 - **Fixed seeds** make the bootstrap interval and the PyTorch models repeatable.
 - **Tested twice from a clean copy:** on Python 3.9 (pandas 2.3, torch 2.8) and on Python 3.12 with the newest releases (pandas 3.1, torch 2.15). Tests, build, app and notebook ran on both, and every number in `results/summary.json` came out the same except the MLP's errors, which differ in the fourth significant digit.
 
@@ -63,7 +62,7 @@ Without uv: `python -m venv .venv && source .venv/bin/activate && pip install -r
 
 ```
 .
-├── README.md                 this page (rendered from report/README_template.md)
+├── README.md                 this page (rendered from docs/README_template.md)
 ├── app.py                    Streamlit app with the tabs "Sun" and "Rockets"
 ├── src/
 │   ├── api.py                requests calls to Open-Meteo and Launch Library 2, cache, pagination generator
@@ -73,15 +72,14 @@ Without uv: `python -m venv .venv && source .venv/bin/activate && pip install -r
 │   ├── torch_models.py       optional PyTorch component
 │   ├── plots.py              every figure, shared by the notebook, the app and the report
 │   ├── build.py              `python -m src.build`: runs the whole pipeline
-│   └── report.py             `python -m src.report`: fills the report and this README with the numbers
+│   └── report.py             `python -m src.report`: fills this README with the numbers
 ├── tests/                    pytest tests on small synthetic inputs
 ├── notebooks/demo.ipynb      step-by-step walk-through (demo.html is an exported copy)
 ├── data/raw/                 cached API responses (JSON)
 ├── data/processed/           tidy tables (CSV), described in data/README.md
 ├── figures/                  figures written by the build, plus two app screenshots
 ├── results/summary.json      every number quoted in the report
-├── report/                   report_template.md -> report.md -> report.pdf
-├── docs/                     proposal, checklist, demo script, progress log
+├── docs/                     proposal, checklist, demo script, progress log, README template
 └── pyproject.toml, uv.lock, requirements.txt
 ```
 

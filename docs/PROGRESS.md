@@ -31,7 +31,7 @@ What was done
 - `src/torch_models.py`: autograd refit of the Q3 model; persistence, linear and MLP models for
   daily ground energy.
 - `app.py`: Streamlit app with the Sun and Rockets tabs.
-- `report/`: the final report, rendered from a template by `src/report.py`.
+- The final report: `src/report.py` fills its numbers into a template from `results/summary.json`.
 - `src/api.py`: launch pagination is now a generator (`iter_launch_pages`) and there is a `Site`
   dataclass. The launch data was not fetched again; the pagination is tested against a fake API.
 
@@ -43,7 +43,7 @@ What was learned
 - A bootstrap interval measures the scatter of the points, not the risk that the model is wrong:
   the exponential and the linear model disagree by about a thousand years.
 - No LaTeX engine is installed on this machine, so the PDF is made by pandoc (Markdown to one
-  self-contained HTML file) and headless Chrome (HTML to PDF); see `report/make_pdf.sh`.
+  self-contained HTML file) and headless Chrome (HTML to PDF).
 
 - Running the clean copy on Python 3.12 pulled in pandas 3, which flagged `.dt.dayofyear` as
   deprecated; `.dt.day_of_year` works on both versions. All results were the same on both
@@ -56,3 +56,12 @@ Open questions
 - Launch counts are not mass to orbit.
 
 Nothing on the final-phase list was skipped.
+
+## 2026-12-10: report folder taken out of the repository
+
+- The written report is submitted on Brightspace, so the `report/` folder (template, Markdown,
+  PDF and the PDF script) is no longer kept in the repository and the README no longer links to it.
+- The README template moved to `docs/README_template.md`. `src/report.py` fills the README from
+  it and skips the report template where the `report/` folder does not exist.
+- `src/report.py` now stops instead of overwriting a rendered file that was edited by hand after
+  the last rendering.

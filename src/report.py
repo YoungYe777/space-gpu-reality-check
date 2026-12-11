@@ -1,13 +1,16 @@
-"""Render the report and the README from their templates and results/summary.json.
+"""Render the README and the written report from their templates and results/summary.json.
 
+    docs/README_template.md    ->  README.md
     report/report_template.md  ->  report/report.md
-    report/README_template.md  ->  README.md
 
 A template is ordinary Markdown with placeholders such as
 {s[q1][best_multiplier]:.1f}. `s` is the dictionary loaded from
 results/summary.json and `t` is a dictionary of Markdown tables built from that
-same dictionary. So every number in the report is filled in by code and can be
-looked up in summary.json under the key written in the template.
+same dictionary. So every number in the README and in the report is filled in
+by code and can be looked up in summary.json under the key written in the template.
+
+The written report is submitted on Brightspace, so the report/ folder is not kept
+in the public repository. A template that is not there is skipped.
 
 Run `python -m src.report` after `python -m src.build`.
 """
@@ -19,8 +22,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SUMMARY_PATH = ROOT / "results" / "summary.json"
 # template -> output
 OUTPUTS = {
+    ROOT / "docs" / "README_template.md": ROOT / "README.md",
     ROOT / "report" / "report_template.md": ROOT / "report" / "report.md",
-    ROOT / "report" / "README_template.md": ROOT / "README.md",
 }
 
 CATEGORY_NAMES = {"desert": "desert", "data_center": "data center"}
@@ -135,6 +138,23 @@ def build_tables(s):
     return tables
 
 
+def edited_by_hand(output_path, input_paths, new_text):
+    """Return True if the output file holds changes that a new rendering would throw away.
+
+    That is the case when the file differs from the text about to be written
+    although it was saved after all of its inputs (the template and
+    summary.json): a person must have changed it after the last rendering.
+    Editing the rendered file instead of its template is an easy mistake, so
+    render() stops in that case instead of silently overwriting the edit.
+    """
+    if not output_path.exists():
+        return False
+    if output_path.read_text(encoding="utf-8") == new_text:
+        return False
+    newest_input = max(path.stat().st_mtime for path in input_paths)
+    return output_path.stat().st_mtime > newest_input
+
+
 def render(template_path, output_path, summary):
     """Fill one template with the numbers from the summary and write the result.
 
@@ -142,7 +162,8 @@ def render(template_path, output_path, summary):
     looks up summary["q3"]["growth_factor"] and formats it with two decimals. If
     the template asks for a key that the last build did not produce (for example
     because PyTorch was not installed), the script stops with a message instead
-    of writing a broken file.
+    of writing a broken file. It also stops if the output file was edited by
+    hand after the last rendering (see edited_by_hand).
     """
     template = template_path.read_text(encoding="utf-8")
     try:
@@ -151,16 +172,29 @@ def render(template_path, output_path, summary):
         raise SystemExit(f"{output_path.name} not rendered: {error!r} is missing from "
                          "results/summary.json. Run `python -m src.build` first (the full "
                          "report needs PyTorch and the NASA POWER cache).")
+    if edited_by_hand(output_path, [template_path, SUMMARY_PATH], text):
+        raise SystemExit(f"{output_path.relative_to(ROOT)} was changed by hand after it was rendered, "
+                         "so it is NOT overwritten. Move the change into "
+                         f"{template_path.relative_to(ROOT)} (or delete the changed file) and run this again.")
     output_path.write_text(text, encoding="utf-8")
     print(f"wrote {output_path.relative_to(ROOT)} ({len(text.split())} words)")
 
 
 def main():
-    """Load results/summary.json once and render every template listed in OUTPUTS."""
+    """Load results/summary.json once and render every template in OUTPUTS that exists.
+
+    The report template lives in report/, which is not part of the public
+    repository, so a missing template is skipped with a message instead of
+    being an error.
+    """
     with open(SUMMARY_PATH, encoding="utf-8") as f:
         summary = json.load(f)
     for template_path, output_path in OUTPUTS.items():
-        render(template_path, output_path, summary)
+        if template_path.exists():
+            render(template_path, output_path, summary)
+        else:
+            print(f"skipped {output_path.relative_to(ROOT)}: "
+                  f"{template_path.relative_to(ROOT)} is not in this copy")
 
 
 if __name__ == "__main__":

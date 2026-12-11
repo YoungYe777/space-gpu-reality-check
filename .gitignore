@@ -13,5 +13,5 @@ __pycache__/
 # locations typed into the app are cached here; the 11 project sites are committed
 data/raw/solar_custom_*.json
 
-# intermediate file of report/make_pdf.sh
-report/report.html
+# the written report is submitted on Brightspace and is not kept in this repository
+report/
