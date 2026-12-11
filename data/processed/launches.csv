@@ -1,0 +1,744 @@
+net,name,vehicle,status,year,success
+2010-06-04 18:45:00+00:00,Falcon 9 v1.0 | Dragon Spacecraft Qualification Unit (DSQU),Falcon 9,Success,2010,True
+2010-12-08 15:43:00+00:00,Falcon 9 v1.0 | SpaceX COTS Demo Flight 1,Falcon 9,Success,2010,True
+2012-05-22 07:44:38+00:00,Falcon 9 v1.0 | SpaceX COTS Demo Flight 2,Falcon 9,Success,2012,True
+2012-10-08 00:35:07+00:00,Falcon 9 v1.0 | SpX CRS-1,Falcon 9,Partial Failure,2012,False
+2013-03-01 15:10:13+00:00,Falcon 9 v1.0 | SpX CRS-2,Falcon 9,Success,2013,True
+2013-09-29 16:00:13+00:00,Falcon 9 v1.1 | CASSIOPE,Falcon 9,Success,2013,True
+2013-12-03 22:41:00+00:00,Falcon 9 v1.1 | SES-8,Falcon 9,Success,2013,True
+2014-01-06 22:06:00+00:00,Falcon 9 v1.1 | Thaicom-6,Falcon 9,Success,2014,True
+2014-04-18 19:25:22+00:00,Falcon 9 v1.1 | SpX CRS-3,Falcon 9,Success,2014,True
+2014-07-14 15:15:00+00:00,Falcon 9 v1.1 | Orbcomm OG2 Mission 1,Falcon 9,Success,2014,True
+2014-08-05 08:00:00+00:00,Falcon 9 v1.1 | Asiasat 8,Falcon 9,Success,2014,True
+2014-09-07 05:00:00+00:00,Falcon 9 v1.1 | AsiaSat 6,Falcon 9,Success,2014,True
+2014-09-21 05:52:03+00:00,Falcon 9 v1.1 | SpX CRS-4,Falcon 9,Success,2014,True
+2015-01-10 09:47:10+00:00,Falcon 9 v1.1 | SpX CRS-5,Falcon 9,Success,2015,True
+2015-02-11 23:03:32+00:00,Falcon 9 | DSCOVR,Falcon 9,Success,2015,True
+2015-03-02 03:50:00+00:00,Falcon 9 v1.1 | Eutelsat 115 West B & ABS-3A,Falcon 9,Success,2015,True
+2015-04-14 20:10:41+00:00,Falcon 9 v1.1 | SpX CRS-6,Falcon 9,Success,2015,True
+2015-04-27 23:03:00+00:00,Falcon 9 v1.1 | TürkmenÄlem 52E/MonacoSAT,Falcon 9,Success,2015,True
+2015-06-28 14:21:11+00:00,Falcon 9 v1.1 | SpX CRS-7,Falcon 9,Failure,2015,False
+2015-12-22 01:29:00+00:00,Falcon 9 Full Thrust | Orbcomm OG2 Mission 2,Falcon 9,Success,2015,True
+2016-01-17 18:42:18+00:00,Falcon 9 v1.1 | Jason-3,Falcon 9,Success,2016,True
+2016-03-04 23:35:00+00:00,Falcon 9 Full Thrust | SES-9,Falcon 9,Success,2016,True
+2016-04-08 20:43:32+00:00,Falcon 9 Full Thrust | SpX CRS-8,Falcon 9,Success,2016,True
+2016-05-06 05:21:00+00:00,Falcon 9 Full Thrust | JCSAT-14,Falcon 9,Success,2016,True
+2016-05-27 21:39:00+00:00,Falcon 9 Full Thrust | Thaicom 8,Falcon 9,Success,2016,True
+2016-06-15 14:29:00+00:00,Falcon 9 Full Thrust | Eutelsat 117 West B & ABS-2A,Falcon 9,Success,2016,True
+2016-07-18 04:45:29+00:00,Falcon 9 Full Thrust | SpX CRS-9,Falcon 9,Success,2016,True
+2016-08-14 05:26:00+00:00,Falcon 9 Full Thrust | JCSAT-16,Falcon 9,Success,2016,True
+2016-09-03 07:00:00+00:00,Falcon 9 Full Thrust | Amos 6 (Failure before launch),Falcon 9,Failure,2016,False
+2017-01-14 17:54:34+00:00,Falcon 9 Full Thrust | Iridium-1,Falcon 9,Success,2017,True
+2017-02-19 14:39:00+00:00,Falcon 9 Full Thrust | SpX CRS-10,Falcon 9,Success,2017,True
+2017-03-16 06:00:00+00:00,Falcon 9 Full Thrust | Echostar 23,Falcon 9,Success,2017,True
+2017-03-30 22:27:00+00:00,Falcon 9 Full Thrust | SES-10,Falcon 9,Success,2017,True
+2017-05-01 11:15:00+00:00,Falcon 9 Full Thrust | NROL-76,Falcon 9,Success,2017,True
+2017-05-15 23:21:00+00:00,Falcon 9 Full Thrust | Inmarsat-5 F4,Falcon 9,Success,2017,True
+2017-06-03 21:07:38+00:00,Falcon 9 Full Thrust | SpX CRS-11,Falcon 9,Success,2017,True
+2017-06-23 19:10:00+00:00,Falcon 9 Full Thrust | BulgariaSat-1,Falcon 9,Success,2017,True
+2017-06-25 20:25:18+00:00,Falcon 9 Full Thrust | Iridium-2,Falcon 9,Success,2017,True
+2017-07-05 23:38:00+00:00,Falcon 9 Full Thrust | Intelsat 35e,Falcon 9,Success,2017,True
+2017-08-14 16:31:37+00:00,Falcon 9 Block 4 | SpX CRS-12,Falcon 9,Success,2017,True
+2017-08-24 18:51:00+00:00,Falcon 9 Full Thrust | Formosat 5,Falcon 9,Success,2017,True
+2017-09-07 14:00:00+00:00,Falcon 9 Block 4 | OTV-5 (X-37B),Falcon 9,Success,2017,True
+2017-10-09 12:37:01+00:00,Falcon 9 Block 4 | Iridium-3,Falcon 9,Success,2017,True
+2017-10-11 22:53:00+00:00,Falcon 9 Full Thrust | Echostar 105/SES-11,Falcon 9,Success,2017,True
+2017-10-30 19:34:00+00:00,Falcon 9 Block 4 | Koreasat 5A,Falcon 9,Success,2017,True
+2017-12-15 15:36:09+00:00,Falcon 9 Full Thrust | SpX CRS-13,Falcon 9,Success,2017,True
+2017-12-23 01:27:34+00:00,Falcon 9 Full Thrust | Iridium-4,Falcon 9,Success,2017,True
+2018-01-08 01:00:00+00:00,Falcon 9 Block 4 | Zuma,Falcon 9,Success,2018,True
+2018-01-31 21:25:00+00:00,Falcon 9 Full Thrust | GovSat (SES-16),Falcon 9,Success,2018,True
+2018-02-06 20:45:00+00:00,Falcon Heavy | Demo (Test Flight),Falcon Heavy,Success,2018,True
+2018-02-22 14:17:00+00:00,"Falcon 9 Full Thrust | PAZ & Microsat-2a, Microsat-2b",Falcon 9,Success,2018,True
+2018-03-06 05:33:00+00:00,Falcon 9 Block 4 | Hispasat 30W-6 (Hispasat 1F),Falcon 9,Success,2018,True
+2018-03-30 14:13:51+00:00,Falcon 9 Block 4 | Iridium-5,Falcon 9,Success,2018,True
+2018-04-02 20:30:38+00:00,Falcon 9 Block 4 | SpX CRS-14,Falcon 9,Success,2018,True
+2018-04-18 22:51:31+00:00,Falcon 9 Block 4 | TESS (Transiting Exoplanet Survey Satellite),Falcon 9,Success,2018,True
+2018-05-11 20:14:00+00:00,Falcon 9 Block 5 | Bangabandhu-1,Falcon 9,Success,2018,True
+2018-05-22 19:47:58+00:00,Falcon 9 Block 4 | Iridium-6 & GRACE-FO,Falcon 9,Success,2018,True
+2018-06-04 04:45:00+00:00,Falcon 9 Block 4 | SES-12,Falcon 9,Success,2018,True
+2018-06-29 09:42:41+00:00,Falcon 9 Block 4 | SpX CRS-15,Falcon 9,Success,2018,True
+2018-07-22 05:50:00+00:00,Falcon 9 Block 5 | Telstar 19 VANTAGE,Falcon 9,Success,2018,True
+2018-07-25 11:39:30+00:00,Falcon 9 Block 5 | Iridium-7,Falcon 9,Success,2018,True
+2018-08-07 05:18:00+00:00,Falcon 9 Block 5 | Merah Putih (Telkom-4),Falcon 9,Success,2018,True
+2018-09-10 04:45:00+00:00,Falcon 9 Block 5 | Telstar 18 VANTAGE,Falcon 9,Success,2018,True
+2018-10-08 02:21:28+00:00,Falcon 9 Block 5 | SAOCOM 1A,Falcon 9,Success,2018,True
+2018-11-15 20:46:00+00:00,Falcon 9 Block 5 | Es'hail 2,Falcon 9,Success,2018,True
+2018-12-03 18:34:05+00:00,Falcon 9 Block 5 | Spaceflight SSO-A,Falcon 9,Success,2018,True
+2018-12-05 18:16:16+00:00,Falcon 9 Block 5 | SpX CRS-16,Falcon 9,Success,2018,True
+2018-12-23 13:51:00+00:00,Falcon 9 Block 5 | GPS III SV01,Falcon 9,Success,2018,True
+2019-01-11 15:31:33+00:00,Falcon 9 Block 5 | Iridium-8,Falcon 9,Success,2019,True
+2019-02-22 01:45:00+00:00,"Falcon 9 Block 5 | Nusantara Satu & GTO-1 (Beresheet, S5)",Falcon 9,Success,2019,True
+2019-03-02 07:49:00+00:00,Falcon 9 Block 5 | SpX-DM1 (Demonstration Mission 1),Falcon 9,Success,2019,True
+2019-04-11 22:35:00+00:00,Falcon Heavy | Arabsat-6A,Falcon Heavy,Success,2019,True
+2019-05-04 06:48:58+00:00,Falcon 9 Block 5 | SpX CRS-17,Falcon 9,Success,2019,True
+2019-05-24 02:30:00+00:00,Falcon 9 Block 5 | Starlink Demo (0.9),Falcon 9,Success,2019,True
+2019-06-12 14:17:00+00:00,Falcon 9 Block 5 | RADARSAT Constellation,Falcon 9,Success,2019,True
+2019-06-25 06:30:00+00:00,Falcon Heavy | STP-2,Falcon Heavy,Success,2019,True
+2019-07-25 22:01:56+00:00,Falcon 9 Block 5 | SpX CRS-18,Falcon 9,Success,2019,True
+2019-07-26 03:45:00+00:00,Starship Hopper | 20m Hop,Starship Prototype,Success,2019,True
+2019-08-06 23:23:00+00:00,Falcon 9 Block 5 | Amos-17,Falcon 9,Success,2019,True
+2019-08-27 22:02:00+00:00,Starship Hopper | 150m Hop,Starship Prototype,Success,2019,True
+2019-11-11 14:56:00+00:00,Falcon 9 Block 5 | Starlink 1,Falcon 9,Success,2019,True
+2019-12-05 17:29:24+00:00,Falcon 9 Block 5 | SpX CRS-19,Falcon 9,Success,2019,True
+2019-12-17 00:10:00+00:00,Falcon 9 Block 5 | JCSAT-18/KACIFIC-1,Falcon 9,Success,2019,True
+2020-01-07 02:19:21+00:00,Falcon 9 Block 5 | Starlink 2,Falcon 9,Success,2020,True
+2020-01-19 15:30:00+00:00,Falcon 9 Block 5 | Dragon In-Flight Abort Test,Falcon 9,Success,2020,True
+2020-01-29 14:06:00+00:00,Falcon 9 Block 5 | Starlink 3,Falcon 9,Success,2020,True
+2020-02-17 15:05:55+00:00,Falcon 9 Block 5 | Starlink 4,Falcon 9,Success,2020,True
+2020-03-07 04:50:31+00:00,Falcon 9 Block 5 | SpX CRS-20,Falcon 9,Success,2020,True
+2020-03-18 12:16:39+00:00,Falcon 9 Block 5 | Starlink 5,Falcon 9,Success,2020,True
+2020-04-22 19:30:00+00:00,Falcon 9 Block 5 | Starlink 6,Falcon 9,Success,2020,True
+2020-05-30 19:22:45+00:00,Falcon 9 Block 5 | SpX-DM2 (Demonstration Mission 2),Falcon 9,Success,2020,True
+2020-06-04 01:25:33+00:00,Falcon 9 Block 5 | Starlink 7,Falcon 9,Success,2020,True
+2020-06-13 09:21:18+00:00,Falcon 9 Block 5 | Starlink 8,Falcon 9,Success,2020,True
+2020-06-30 20:10:46+00:00,Falcon 9 Block 5 | GPS III SV03,Falcon 9,Success,2020,True
+2020-07-20 21:30:00+00:00,Falcon 9 Block 5 | ANASIS-II,Falcon 9,Success,2020,True
+2020-08-04 23:57:00+00:00,Starship SN5 | 150m Hop,Starship Prototype,Success,2020,True
+2020-08-07 05:12:00+00:00,Falcon 9 Block 5 | Starlink 9,Falcon 9,Success,2020,True
+2020-08-18 14:31:00+00:00,Falcon 9 Block 5 | Starlink 10,Falcon 9,Success,2020,True
+2020-08-30 23:18:00+00:00,Falcon 9 Block 5 | SAOCOM 1B,Falcon 9,Success,2020,True
+2020-09-03 12:46:14+00:00,Falcon 9 Block 5 | Starlink 11,Falcon 9,Success,2020,True
+2020-09-03 17:48:00+00:00,Starship SN6 | 150m Hop,Starship Prototype,Success,2020,True
+2020-10-06 11:29:34+00:00,Falcon 9 Block 5 | Starlink 12,Falcon 9,Success,2020,True
+2020-10-18 12:25:57+00:00,Falcon 9 Block 5 | Starlink 13,Falcon 9,Success,2020,True
+2020-10-24 15:31:34+00:00,Falcon 9 Block 5 | Starlink 14,Falcon 9,Success,2020,True
+2020-11-05 23:24:23+00:00,Falcon 9 Block 5 | GPS III SV04,Falcon 9,Success,2020,True
+2020-11-16 00:27:17+00:00,Falcon 9 Block 5 | Crew-1,Falcon 9,Success,2020,True
+2020-11-21 17:17:08+00:00,Falcon 9 Block 5 | Sentinel-6 Michael Freilich,Falcon 9,Success,2020,True
+2020-11-25 02:13:12+00:00,Falcon 9 Block 5 | Starlink 15,Falcon 9,Success,2020,True
+2020-12-06 16:17:08+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-21,Falcon 9,Success,2020,True
+2020-12-09 22:45:25+00:00,Starship SN8 | 12.5 km Flight,Starship Prototype,Partial Failure,2020,False
+2020-12-13 17:30:00+00:00,Falcon 9 Block 5 | Sirius SXM-7,Falcon 9,Success,2020,True
+2020-12-19 14:00:00+00:00,Falcon 9 Block 5 | NROL-108,Falcon 9,Success,2020,True
+2021-01-08 02:15:00+00:00,Falcon 9 Block 5 | Türksat 5A,Falcon 9,Success,2021,True
+2021-01-20 13:02:00+00:00,Falcon 9 Block 5 | Starlink 16,Falcon 9,Success,2021,True
+2021-01-24 15:00:00+00:00,Falcon 9 Block 5 | Transporter 1 (Dedicated SSO Rideshare),Falcon 9,Success,2021,True
+2021-02-02 20:25:15+00:00,Starship SN9 | 10 km Flight,Starship Prototype,Partial Failure,2021,False
+2021-02-04 06:19:54+00:00,Falcon 9 Block 5 | Starlink 18,Falcon 9,Success,2021,True
+2021-02-16 03:59:37+00:00,Falcon 9 Block 5 | Starlink 19,Falcon 9,Success,2021,True
+2021-03-03 23:15:00+00:00,Starship SN10 | 10 km Flight,Starship Prototype,Success,2021,True
+2021-03-04 08:24:54+00:00,Falcon 9 Block 5 | Starlink 17,Falcon 9,Success,2021,True
+2021-03-11 08:13:29+00:00,Falcon 9 Block 5 | Starlink 20,Falcon 9,Success,2021,True
+2021-03-14 10:01:26+00:00,Falcon 9 Block 5 | Starlink 21,Falcon 9,Success,2021,True
+2021-03-24 08:28:00+00:00,Falcon 9 Block 5 | Starlink 22,Falcon 9,Success,2021,True
+2021-03-30 13:00:00+00:00,Starship SN11 | 10 km Flight,Starship Prototype,Failure,2021,False
+2021-04-07 16:34:00+00:00,Falcon 9 Block 5 | Starlink 23,Falcon 9,Success,2021,True
+2021-04-23 09:49:02+00:00,Falcon 9 Block 5 | Crew-2,Falcon 9,Success,2021,True
+2021-04-29 03:44:30+00:00,Falcon 9 Block 5 | Starlink 24,Falcon 9,Success,2021,True
+2021-05-04 19:01:00+00:00,Falcon 9 Block 5 | Starlink 25,Falcon 9,Success,2021,True
+2021-05-05 22:24:00+00:00,Starship SN15 | 10 km Flight,Starship Prototype,Success,2021,True
+2021-05-09 06:42:00+00:00,Falcon 9 Block 5 | Starlink 27,Falcon 9,Success,2021,True
+2021-05-15 22:56:00+00:00,Falcon 9 Block 5 | Starlink 26,Falcon 9,Success,2021,True
+2021-05-26 18:59:00+00:00,Falcon 9 Block 5 | Starlink 28,Falcon 9,Success,2021,True
+2021-06-03 17:29:15+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-22,Falcon 9,Success,2021,True
+2021-06-06 04:26:00+00:00,Falcon 9 Block 5 | Sirius SXM-8,Falcon 9,Success,2021,True
+2021-06-17 16:09:35+00:00,Falcon 9 Block 5 | GPS III SV05,Falcon 9,Success,2021,True
+2021-06-30 19:31:00+00:00,Falcon 9 Block 5 | Transporter 2 (Dedicated SSO Rideshare),Falcon 9,Success,2021,True
+2021-08-29 07:14:49+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-23,Falcon 9,Success,2021,True
+2021-09-14 03:55:50+00:00,Falcon 9 Block 5 | Starlink Group 2-1,Falcon 9,Success,2021,True
+2021-09-16 00:02:56+00:00,Falcon 9 Block 5 | Inspiration4,Falcon 9,Success,2021,True
+2021-11-11 02:03:31+00:00,Falcon 9 Block 5 | Crew-3,Falcon 9,Success,2021,True
+2021-11-13 12:18:56+00:00,Falcon 9 Block 5 | Starlink Group 4-1,Falcon 9,Success,2021,True
+2021-11-24 06:21:02+00:00,Falcon 9 Block 5 | Double Asteroid Redirection Test (DART),Falcon 9,Success,2021,True
+2021-12-02 23:12:00+00:00,Falcon 9 Block 5 | Starlink Group 4-3,Falcon 9,Success,2021,True
+2021-12-09 06:00:00+00:00,Falcon 9 Block 5 | X-Ray Polarimetry Explorer (IXPE),Falcon 9,Success,2021,True
+2021-12-18 12:41:40+00:00,Falcon 9 Block 5 | Starlink Group 4-4,Falcon 9,Success,2021,True
+2021-12-19 03:58:39+00:00,Falcon 9 Block 5 | Türksat 5B,Falcon 9,Success,2021,True
+2021-12-21 10:07:08+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-24,Falcon 9,Success,2021,True
+2022-01-06 21:49:10+00:00,Falcon 9 Block 5 | Starlink Group 4-5,Falcon 9,Success,2022,True
+2022-01-13 15:25:39+00:00,Falcon 9 Block 5 | Transporter 3 (Dedicated SSO Rideshare),Falcon 9,Success,2022,True
+2022-01-19 02:02:40+00:00,Falcon 9 Block 5 | Starlink Group 4-6,Falcon 9,Success,2022,True
+2022-01-31 23:11:14+00:00,Falcon 9 Block 5 | CSG-2,Falcon 9,Success,2022,True
+2022-02-02 20:27:26+00:00,Falcon 9 Block 5 | NROL-87,Falcon 9,Success,2022,True
+2022-02-03 18:13:20+00:00,Falcon 9 Block 5 | Starlink Group 4-7,Falcon 9,Success,2022,True
+2022-02-21 14:44:20+00:00,Falcon 9 Block 5 | Starlink Group 4-8,Falcon 9,Success,2022,True
+2022-02-25 17:12:10+00:00,Falcon 9 Block 5 | Starlink Group 4-11,Falcon 9,Success,2022,True
+2022-03-03 14:25:00+00:00,Falcon 9 Block 5 | Starlink Group 4-9,Falcon 9,Success,2022,True
+2022-03-09 13:45:00+00:00,Falcon 9 Block 5 | Starlink Group 4-10,Falcon 9,Success,2022,True
+2022-03-19 04:42:30+00:00,Falcon 9 Block 5 | Starlink Group 4-12,Falcon 9,Success,2022,True
+2022-04-01 16:24:17+00:00,Falcon 9 Block 5 | Transporter 4 (Dedicated SSO Rideshare),Falcon 9,Success,2022,True
+2022-04-08 15:17:11+00:00,Falcon 9 Block 5 | Axiom Space Mission 1,Falcon 9,Success,2022,True
+2022-04-17 13:13:12+00:00,Falcon 9 Block 5 | NROL-85,Falcon 9,Success,2022,True
+2022-04-21 17:51:40+00:00,Falcon 9 Block 5 | Starlink Group 4-14,Falcon 9,Success,2022,True
+2022-04-27 07:52:55+00:00,Falcon 9 Block 5 | Crew-4,Falcon 9,Success,2022,True
+2022-04-29 21:27:10+00:00,Falcon 9 Block 5 | Starlink Group 4-16,Falcon 9,Success,2022,True
+2022-05-06 09:42:00+00:00,Falcon 9 Block 5 | Starlink Group 4-17,Falcon 9,Success,2022,True
+2022-05-13 22:07:50+00:00,Falcon 9 Block 5 | Starlink Group 4-13,Falcon 9,Success,2022,True
+2022-05-14 20:40:50+00:00,Falcon 9 Block 5 | Starlink Group 4-15,Falcon 9,Success,2022,True
+2022-05-18 10:59:40+00:00,Falcon 9 Block 5 | Starlink Group 4-18,Falcon 9,Success,2022,True
+2022-05-25 18:35:00+00:00,Falcon 9 Block 5 | Transporter 5 (Dedicated SSO Rideshare),Falcon 9,Success,2022,True
+2022-06-08 21:04:00+00:00,Falcon 9 Block 5 | Nilesat-301,Falcon 9,Success,2022,True
+2022-06-17 16:08:50+00:00,Falcon 9 Block 5 | Starlink Group 4-19,Falcon 9,Success,2022,True
+2022-06-18 14:19:52+00:00,Falcon 9 Block 5 | SARah 1,Falcon 9,Success,2022,True
+2022-06-19 04:27:36+00:00,Falcon 9 Block 5 | Globalstar-2 FM15 & USA 328-331,Falcon 9,Success,2022,True
+2022-06-29 21:04:00+00:00,Falcon 9 Block 5 | SES-22,Falcon 9,Success,2022,True
+2022-07-07 13:11:00+00:00,Falcon 9 Block 5 | Starlink Group 4-21,Falcon 9,Success,2022,True
+2022-07-11 01:39:40+00:00,Falcon 9 Block 5 | Starlink Group 3-1,Falcon 9,Success,2022,True
+2022-07-15 00:44:20+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-25,Falcon 9,Success,2022,True
+2022-07-17 14:20:00+00:00,Falcon 9 Block 5 | Starlink Group 4-22,Falcon 9,Success,2022,True
+2022-07-22 17:39:40+00:00,Falcon 9 Block 5 | Starlink Group 3-2,Falcon 9,Success,2022,True
+2022-07-24 13:38:20+00:00,Falcon 9 Block 5 | Starlink Group 4-25,Falcon 9,Success,2022,True
+2022-08-04 23:08:48+00:00,Falcon 9 Block 5 | Danuri (KPLO - Korean Pathfinder Lunar Orbiter),Falcon 9,Success,2022,True
+2022-08-10 02:14:40+00:00,Falcon 9 Block 5 | Starlink Group 4-26,Falcon 9,Success,2022,True
+2022-08-12 21:40:20+00:00,Falcon 9 Block 5 | Starlink Group 3-3,Falcon 9,Success,2022,True
+2022-08-19 19:21:20+00:00,Falcon 9 Block 5 | Starlink Group 4-27,Falcon 9,Success,2022,True
+2022-08-28 03:41:20+00:00,Falcon 9 Block 5 | Starlink Group 4-23,Falcon 9,Success,2022,True
+2022-08-31 05:40:10+00:00,Falcon 9 Block 5 | Starlink Group 3-4,Falcon 9,Success,2022,True
+2022-09-05 02:09:40+00:00,Falcon 9 Block 5 | Starlink Group 4-20 & Varuna-TDM,Falcon 9,Success,2022,True
+2022-09-11 01:20:00+00:00,Falcon 9 Block 5 | Starlink Group 4-2 & BlueWalker 3,Falcon 9,Success,2022,True
+2022-09-19 00:18:40+00:00,Falcon 9 Block 5 | Starlink Group 4-34,Falcon 9,Success,2022,True
+2022-09-24 23:32:10+00:00,Falcon 9 Block 5 | Starlink Group 4-35,Falcon 9,Success,2022,True
+2022-10-05 16:00:57+00:00,Falcon 9 Block 5 | Crew-5,Falcon 9,Success,2022,True
+2022-10-05 23:10:30+00:00,Falcon 9 Block 5 | Starlink Group 4-29,Falcon 9,Success,2022,True
+2022-10-08 23:05:00+00:00,Falcon 9 Block 5 | Galaxy 33 & 34,Falcon 9,Success,2022,True
+2022-10-15 05:22:00+00:00,Falcon 9 Block 5 | Hotbird 13F,Falcon 9,Success,2022,True
+2022-10-20 14:50:40+00:00,Falcon 9 Block 5 | Starlink Group 4-36,Falcon 9,Success,2022,True
+2022-10-28 01:14:10+00:00,Falcon 9 Block 5 | Starlink Group 4-31,Falcon 9,Success,2022,True
+2022-11-01 13:41:00+00:00,Falcon Heavy | USSF-44,Falcon Heavy,Success,2022,True
+2022-11-03 05:22:00+00:00,Falcon 9 Block 5 | Hotbird 13G,Falcon 9,Success,2022,True
+2022-11-12 16:06:00+00:00,Falcon 9 Block 5 | Galaxy 31 & 32,Falcon 9,Success,2022,True
+2022-11-23 02:57:00+00:00,Falcon 9 Block 5 | Eutelsat 10B,Falcon 9,Success,2022,True
+2022-11-26 19:20:43+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-26,Falcon 9,Success,2022,True
+2022-12-08 22:27:48+00:00,Falcon 9 Block 5 | OneWeb 15,Falcon 9,Success,2022,True
+2022-12-11 07:38:13+00:00,Falcon 9 Block 5 | Hakuto-R M1 & Lunar Flashlight,Falcon 9,Success,2022,True
+2022-12-16 11:46:47+00:00,Falcon 9 Block 5 | SWOT (Surface Water and Ocean Topography),Falcon 9,Success,2022,True
+2022-12-16 22:48:00+00:00,Falcon 9 Block 5 | O3b mPower 1 & 2,Falcon 9,Success,2022,True
+2022-12-17 21:32:30+00:00,Falcon 9 Block 5 | Starlink Group 4-37,Falcon 9,Success,2022,True
+2022-12-28 09:34:00+00:00,Falcon 9 Block 5 | Starlink Group 5-1,Falcon 9,Success,2022,True
+2022-12-30 07:38:00+00:00,Falcon 9 Block 5 | EROS-C3,Falcon 9,Success,2022,True
+2023-01-03 14:55:56+00:00,Falcon 9 Block 5 | Transporter 6 (Dedicated SSO Rideshare),Falcon 9,Success,2023,True
+2023-01-10 04:50:17+00:00,Falcon 9 Block 5 | OneWeb 16,Falcon 9,Success,2023,True
+2023-01-15 22:56:00+00:00,Falcon Heavy | USSF-67,Falcon Heavy,Success,2023,True
+2023-01-18 12:24:00+00:00,Falcon 9 Block 5 | GPS III SV06,Falcon 9,Success,2023,True
+2023-01-19 15:43:10+00:00,Falcon 9 Block 5 | Starlink Group 2-4,Falcon 9,Success,2023,True
+2023-01-26 09:32:20+00:00,Falcon 9 Block 5 | Starlink Group 5-2,Falcon 9,Success,2023,True
+2023-01-31 16:15:00+00:00,Falcon 9 Block 5 | Starlink Group 2-6 & ION SCV009,Falcon 9,Success,2023,True
+2023-02-02 07:58:20+00:00,Falcon 9 Block 5 | Starlink Group 5-3,Falcon 9,Success,2023,True
+2023-02-07 01:32:00+00:00,Falcon 9 Block 5 | Amazonas Nexus,Falcon 9,Success,2023,True
+2023-02-12 05:10:10+00:00,Falcon 9 Block 5 | Starlink Group 5-4,Falcon 9,Success,2023,True
+2023-02-17 19:12:20+00:00,Falcon 9 Block 5 | Starlink Group 2-5,Falcon 9,Success,2023,True
+2023-02-18 03:59:00+00:00,Falcon 9 Block 5 | Inmarsat-6 F2,Falcon 9,Success,2023,True
+2023-02-27 23:13:50+00:00,Falcon 9 Block 5 | Starlink Group 6-1,Falcon 9,Success,2023,True
+2023-03-02 05:34:14+00:00,Falcon 9 Block 5 | Crew-6,Falcon 9,Success,2023,True
+2023-03-03 18:38:50+00:00,Falcon 9 Block 5 | Starlink Group 2-7,Falcon 9,Success,2023,True
+2023-03-09 19:13:28+00:00,Falcon 9 Block 5 | OneWeb 17,Falcon 9,Success,2023,True
+2023-03-15 00:30:42+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-27,Falcon 9,Success,2023,True
+2023-03-17 19:26:40+00:00,Falcon 9 Block 5 | Starlink Group 2-8,Falcon 9,Success,2023,True
+2023-03-17 23:38:00+00:00,Falcon 9 Block 5 | SES-18 & SES-19,Falcon 9,Success,2023,True
+2023-03-24 15:43:10+00:00,Falcon 9 Block 5 | Starlink Group 5-5,Falcon 9,Success,2023,True
+2023-03-29 20:01:00+00:00,Falcon 9 Block 5 | Starlink Group 5-10,Falcon 9,Success,2023,True
+2023-04-02 14:29:00+00:00,Falcon 9 Block 5 | SDA Tranche 0A,Falcon 9,Success,2023,True
+2023-04-07 04:30:00+00:00,Falcon 9 Block 5 | Intelsat 40e,Falcon 9,Success,2023,True
+2023-04-15 06:47:39+00:00,Falcon 9 Block 5 | Transporter 7 (Dedicated SSO Rideshare),Falcon 9,Success,2023,True
+2023-04-19 14:31:10+00:00,Falcon 9 Block 5 | Starlink Group 6-2,Falcon 9,Success,2023,True
+2023-04-20 13:33:09+00:00,Starship | Integrated Flight Test,Starship,Failure,2023,False
+2023-04-27 13:40:50+00:00,Falcon 9 Block 5 | Starlink Group 3-5,Falcon 9,Success,2023,True
+2023-04-28 22:12:00+00:00,Falcon 9 Block 5 | O3b mPower 3 & 4,Falcon 9,Success,2023,True
+2023-05-01 00:26:00+00:00,Falcon Heavy | ViaSat-3 F1 (ViaSat-3 Americas) & others,Falcon Heavy,Success,2023,True
+2023-05-04 07:31:00+00:00,Falcon 9 Block 5 | Starlink Group 5-6,Falcon 9,Success,2023,True
+2023-05-10 20:09:00+00:00,Falcon 9 Block 5 | Starlink Group 2-9,Falcon 9,Success,2023,True
+2023-05-14 05:03:50+00:00,Falcon 9 Block 5 | Starlink Group 5-9,Falcon 9,Success,2023,True
+2023-05-19 06:19:30+00:00,Falcon 9 Block 5 | Starlink Group 6-3,Falcon 9,Success,2023,True
+2023-05-20 13:16:33+00:00,Falcon 9 Block 5 | Iridium-9 & OneWeb 19,Falcon 9,Success,2023,True
+2023-05-21 21:37:09+00:00,Falcon 9 Block 5 | Axiom Space Mission 2,Falcon 9,Success,2023,True
+2023-05-27 04:30:00+00:00,Falcon 9 Block 5 | BADR-8,Falcon 9,Success,2023,True
+2023-05-31 06:02:30+00:00,Falcon 9 Block 5 | Starlink Group 2-10,Falcon 9,Success,2023,True
+2023-06-04 12:20:00+00:00,Falcon 9 Block 5 | Starlink Group 6-4,Falcon 9,Success,2023,True
+2023-06-05 15:47:00+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-28,Falcon 9,Success,2023,True
+2023-06-12 07:10:50+00:00,Falcon 9 Block 5 | Starlink Group 5-11,Falcon 9,Success,2023,True
+2023-06-12 21:35:00+00:00,Falcon 9 Block 5 | Transporter 8 (Dedicated SSO Rideshare),Falcon 9,Success,2023,True
+2023-06-18 22:21:00+00:00,Falcon 9 Block 5 | Satria-1,Falcon 9,Success,2023,True
+2023-06-22 07:19:00+00:00,Falcon 9 Block 5 | Starlink Group 5-7,Falcon 9,Success,2023,True
+2023-06-23 15:35:10+00:00,Falcon 9 Block 5 | Starlink Group 5-12,Falcon 9,Success,2023,True
+2023-07-01 15:12:00+00:00,Falcon 9 Block 5 | Euclid,Falcon 9,Success,2023,True
+2023-07-07 19:29:50+00:00,Falcon 9 Block 5 | Starlink Group 5-13,Falcon 9,Success,2023,True
+2023-07-10 03:58:50+00:00,Falcon 9 Block 5 | Starlink Group 6-5,Falcon 9,Success,2023,True
+2023-07-16 03:50:00+00:00,Falcon 9 Block 5 | Starlink Group 5-15,Falcon 9,Success,2023,True
+2023-07-20 04:09:30+00:00,Falcon 9 Block 5 | Starlink Group 6-15,Falcon 9,Success,2023,True
+2023-07-24 00:50:30+00:00,Falcon 9 Block 5 | Starlink Group 6-6,Falcon 9,Success,2023,True
+2023-07-28 04:01:10+00:00,Falcon 9 Block 5 | Starlink Group 6-7,Falcon 9,Success,2023,True
+2023-07-29 03:04:00+00:00,Falcon Heavy | EchoStar 24/Jupiter-3,Falcon Heavy,Success,2023,True
+2023-08-03 05:00:00+00:00,Falcon 9 Block 5 | Galaxy 37,Falcon 9,Success,2023,True
+2023-08-07 02:41:10+00:00,Falcon 9 Block 5 | Starlink Group 6-8,Falcon 9,Success,2023,True
+2023-08-08 03:57:00+00:00,Falcon 9 Block 5 | Starlink Group 6-20,Falcon 9,Success,2023,True
+2023-08-11 05:17:40+00:00,Falcon 9 Block 5 | Starlink Group 6-9,Falcon 9,Success,2023,True
+2023-08-17 03:36:50+00:00,Falcon 9 Block 5 | Starlink Group 6-10,Falcon 9,Success,2023,True
+2023-08-22 09:37:30+00:00,Falcon 9 Block 5 | Starlink Group 7-1,Falcon 9,Success,2023,True
+2023-08-26 07:27:27+00:00,Falcon 9 Block 5 | Crew-7,Falcon 9,Success,2023,True
+2023-08-27 01:05:40+00:00,Falcon 9 Block 5 | Starlink Group 6-11,Falcon 9,Success,2023,True
+2023-09-01 02:21:50+00:00,Falcon 9 Block 5 | Starlink Group 6-13,Falcon 9,Success,2023,True
+2023-09-02 14:25:00+00:00,Falcon 9 Block 5 | SDA Tranche 0B,Falcon 9,Success,2023,True
+2023-09-04 02:47:20+00:00,Falcon 9 Block 5 | Starlink Group 6-12,Falcon 9,Success,2023,True
+2023-09-09 03:12:50+00:00,Falcon 9 Block 5 | Starlink Group 6-14,Falcon 9,Success,2023,True
+2023-09-12 06:57:50+00:00,Falcon 9 Block 5 | Starlink Group 7-2,Falcon 9,Success,2023,True
+2023-09-16 03:38:20+00:00,Falcon 9 Block 5 | Starlink Group 6-16,Falcon 9,Success,2023,True
+2023-09-20 03:38:10+00:00,Falcon 9 Block 5 | Starlink Group 6-17,Falcon 9,Success,2023,True
+2023-09-24 03:38:30+00:00,Falcon 9 Block 5 | Starlink Group 6-18,Falcon 9,Success,2023,True
+2023-09-25 08:48:20+00:00,Falcon 9 Block 5 | Starlink Group 7-3,Falcon 9,Success,2023,True
+2023-09-30 02:00:00+00:00,Falcon 9 Block 5 | Starlink Group 6-19,Falcon 9,Success,2023,True
+2023-10-05 05:36:30+00:00,Falcon 9 Block 5 | Starlink Group 6-21,Falcon 9,Success,2023,True
+2023-10-09 07:43:00+00:00,Falcon 9 Block 5 | Starlink Group 7-4,Falcon 9,Success,2023,True
+2023-10-13 14:19:43+00:00,Falcon Heavy | Psyche,Falcon Heavy,Success,2023,True
+2023-10-13 23:01:10+00:00,Falcon 9 Block 5 | Starlink Group 6-22,Falcon 9,Success,2023,True
+2023-10-18 00:39:00+00:00,Falcon 9 Block 5 | Starlink Group 6-23,Falcon 9,Success,2023,True
+2023-10-21 08:23:00+00:00,Falcon 9 Block 5 | Starlink Group 7-5,Falcon 9,Success,2023,True
+2023-10-22 02:17:00+00:00,Falcon 9 Block 5 | Starlink Group 6-24,Falcon 9,Success,2023,True
+2023-10-29 09:00:00+00:00,Falcon 9 Block 5 | Starlink Group 7-6,Falcon 9,Success,2023,True
+2023-10-30 23:20:30+00:00,Falcon 9 Block 5 | Starlink Group 6-25,Falcon 9,Success,2023,True
+2023-11-04 00:37:20+00:00,Falcon 9 Block 5 | Starlink Group 6-26,Falcon 9,Success,2023,True
+2023-11-08 05:05:30+00:00,Falcon 9 Block 5 | Starlink Group 6-27,Falcon 9,Success,2023,True
+2023-11-10 01:28:14+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-29,Falcon 9,Success,2023,True
+2023-11-11 18:49:00+00:00,Falcon 9 Block 5 | Transporter 9 (Dedicated SSO Rideshare),Falcon 9,Success,2023,True
+2023-11-12 21:08:00+00:00,Falcon 9 Block 5 | O3b mPower 5 & 6,Falcon 9,Success,2023,True
+2023-11-18 05:05:50+00:00,Falcon 9 Block 5 | Starlink Group 6-28,Falcon 9,Success,2023,True
+2023-11-18 13:02:50+00:00,Starship | Integrated Flight Test 2,Starship,Partial Failure,2023,False
+2023-11-20 10:30:40+00:00,Falcon 9 Block 5 | Starlink Group 7-7,Falcon 9,Success,2023,True
+2023-11-22 07:47:40+00:00,Falcon 9 Block 5 | Starlink Group 6-29,Falcon 9,Success,2023,True
+2023-11-28 04:20:00+00:00,Falcon 9 Block 5 | Starlink Group 6-30,Falcon 9,Success,2023,True
+2023-12-01 18:19:00+00:00,Falcon 9 Block 5 | 425 Project Flight 1 & rideshare,Falcon 9,Success,2023,True
+2023-12-03 04:00:50+00:00,Falcon 9 Block 5 | Starlink Group 6-31,Falcon 9,Success,2023,True
+2023-12-07 05:07:30+00:00,Falcon 9 Block 5 | Starlink Group 6-33,Falcon 9,Success,2023,True
+2023-12-08 08:03:40+00:00,Falcon 9 Block 5 | Starlink Group 7-8,Falcon 9,Success,2023,True
+2023-12-19 04:01:00+00:00,Falcon 9 Block 5 | Starlink Group 6-34,Falcon 9,Success,2023,True
+2023-12-23 05:33:00+00:00,Falcon 9 Block 5 | Starlink Group 6-32,Falcon 9,Success,2023,True
+2023-12-24 13:11:00+00:00,Falcon 9 Block 5 | SARah 2 & 3,Falcon 9,Success,2023,True
+2023-12-29 01:07:00+00:00,Falcon Heavy | OTV-7 (X-37B) (USSF-52),Falcon Heavy,Success,2023,True
+2023-12-29 04:01:40+00:00,Falcon 9 Block 5 | Starlink Group 6-36,Falcon 9,Success,2023,True
+2024-01-03 03:44:20+00:00,Falcon 9 Block 5 | Starlink Group 7-9,Falcon 9,Success,2024,True
+2024-01-03 23:04:00+00:00,Falcon 9 Block 5 | Ovzon-3,Falcon 9,Success,2024,True
+2024-01-07 22:35:40+00:00,Falcon 9 Block 5 | Starlink Group 6-35,Falcon 9,Success,2024,True
+2024-01-14 08:59:30+00:00,Falcon 9 Block 5 | Starlink Group 7-10,Falcon 9,Success,2024,True
+2024-01-15 01:52:00+00:00,Falcon 9 Block 5 | Starlink Group 6-37,Falcon 9,Success,2024,True
+2024-01-18 21:49:11+00:00,Falcon 9 Block 5 | Axiom Space Mission 3,Falcon 9,Success,2024,True
+2024-01-24 00:35:00+00:00,Falcon 9 Block 5 | Starlink Group 7-11,Falcon 9,Success,2024,True
+2024-01-29 01:10:00+00:00,Falcon 9 Block 5 | Starlink Group 6-38,Falcon 9,Success,2024,True
+2024-01-29 05:57:20+00:00,Falcon 9 Block 5 | Starlink Group 7-12,Falcon 9,Success,2024,True
+2024-01-30 17:07:21+00:00,Falcon 9 Block 5 | Cygnus CRS-2 NG-20 (S.S. Patricia “Patty” Hilliard Robertson),Falcon 9,Success,2024,True
+2024-02-08 06:33:36+00:00,"Falcon 9 Block 5 | PACE (Plankton, Aerosol, Cloud, ocean Ecosystem)",Falcon 9,Success,2024,True
+2024-02-10 00:34:00+00:00,Falcon 9 Block 5 | Starlink Group 7-13,Falcon 9,Success,2024,True
+2024-02-14 22:30:00+00:00,Falcon 9 Block 5 | USSF-124,Falcon 9,Success,2024,True
+2024-02-15 06:05:37+00:00,Falcon 9 Block 5 | Nova-C IM-1,Falcon 9,Success,2024,True
+2024-02-15 21:34:30+00:00,Falcon 9 Block 5 | Starlink Group 7-14,Falcon 9,Success,2024,True
+2024-02-20 20:11:00+00:00,Falcon 9 Block 5 | HTS-113BT (Merah Putih 2),Falcon 9,Success,2024,True
+2024-02-23 04:11:50+00:00,Falcon 9 Block 5 | Starlink Group 7-15,Falcon 9,Success,2024,True
+2024-02-25 22:06:00+00:00,Falcon 9 Block 5 | Starlink Group 6-39,Falcon 9,Success,2024,True
+2024-02-29 15:30:00+00:00,Falcon 9 Block 5 | Starlink Group 6-40,Falcon 9,Success,2024,True
+2024-03-04 03:53:38+00:00,Falcon 9 Block 5 | Crew-8,Falcon 9,Success,2024,True
+2024-03-04 22:05:00+00:00,Falcon 9 Block 5 | Transporter 10 (Dedicated SSO Rideshare),Falcon 9,Success,2024,True
+2024-03-04 23:56:00+00:00,Falcon 9 Block 5 | Starlink Group 6-41,Falcon 9,Success,2024,True
+2024-03-10 23:05:00+00:00,Falcon 9 Block 5 | Starlink Group 6-43,Falcon 9,Success,2024,True
+2024-03-11 04:09:00+00:00,Falcon 9 Block 5 | Starlink Group 7-17,Falcon 9,Success,2024,True
+2024-03-14 13:25:00+00:00,Starship | Integrated Flight Test 3,Starship,Success,2024,True
+2024-03-16 00:21:00+00:00,Falcon 9 Block 5 | Starlink Group 6-44,Falcon 9,Success,2024,True
+2024-03-19 02:28:00+00:00,Falcon 9 Block 5 | Starlink Group 7-16,Falcon 9,Success,2024,True
+2024-03-21 20:55:09+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-30,Falcon 9,Success,2024,True
+2024-03-24 03:09:00+00:00,Falcon 9 Block 5 | Starlink Group 6-42,Falcon 9,Success,2024,True
+2024-03-25 23:42:00+00:00,Falcon 9 Block 5 | Starlink Group 6-46,Falcon 9,Success,2024,True
+2024-03-30 21:52:00+00:00,Falcon 9 Block 5 | Eutelsat 36D,Falcon 9,Success,2024,True
+2024-03-31 01:30:00+00:00,Falcon 9 Block 5 | Starlink Group 6-45,Falcon 9,Success,2024,True
+2024-04-02 02:30:00+00:00,Falcon 9 Block 5 | Starlink Group 7-18,Falcon 9,Success,2024,True
+2024-04-05 09:12:00+00:00,Falcon 9 Block 5 | Starlink Group 6-47,Falcon 9,Success,2024,True
+2024-04-07 02:25:00+00:00,Falcon 9 Block 5 | Starlink Group 8-1,Falcon 9,Success,2024,True
+2024-04-07 23:16:57+00:00,Falcon 9 Block 5 | Bandwagon 1 (Dedicated Mid-Inclination Rideshare),Falcon 9,Success,2024,True
+2024-04-10 05:40:00+00:00,Falcon 9 Block 5 | Starlink Group 6-48,Falcon 9,Success,2024,True
+2024-04-11 14:25:00+00:00,Falcon 9 Block 5 | USSF-62,Falcon 9,Success,2024,True
+2024-04-13 01:40:00+00:00,Falcon 9 Block 5 | Starlink Group 6-49,Falcon 9,Success,2024,True
+2024-04-17 21:26:00+00:00,Falcon 9 Block 5 | Starlink Group 6-51,Falcon 9,Success,2024,True
+2024-04-18 22:40:00+00:00,Falcon 9 Block 5 | Starlink Group 6-52,Falcon 9,Success,2024,True
+2024-04-23 22:17:00+00:00,Falcon 9 Block 5 | Starlink Group 6-53,Falcon 9,Success,2024,True
+2024-04-28 00:34:00+00:00,Falcon 9 Block 5 | Galileo L12 (FOC FM25 & FM27),Falcon 9,Success,2024,True
+2024-04-28 22:08:00+00:00,Falcon 9 Block 5 | Starlink Group 6-54,Falcon 9,Success,2024,True
+2024-05-02 18:36:00+00:00,Falcon 9 Block 5 | WorldView Legion 1 & 2,Falcon 9,Success,2024,True
+2024-05-03 02:37:00+00:00,Falcon 9 Block 5 | Starlink Group 6-55,Falcon 9,Success,2024,True
+2024-05-06 18:14:00+00:00,Falcon 9 Block 5 | Starlink Group 6-57,Falcon 9,Success,2024,True
+2024-05-08 18:42:00+00:00,Falcon 9 Block 5 | Starlink Group 6-56,Falcon 9,Success,2024,True
+2024-05-10 04:30:00+00:00,Falcon 9 Block 5 | Starlink Group 8-2,Falcon 9,Success,2024,True
+2024-05-13 00:53:00+00:00,Falcon 9 Block 5 | Starlink Group 6-58,Falcon 9,Success,2024,True
+2024-05-14 18:39:00+00:00,Falcon 9 Block 5 | Starlink Group 8-7,Falcon 9,Success,2024,True
+2024-05-18 00:32:00+00:00,Falcon 9 Block 5 | Starlink Group 6-59,Falcon 9,Success,2024,True
+2024-05-22 08:00:00+00:00,Falcon 9 Block 5 | NROL-146,Falcon 9,Success,2024,True
+2024-05-23 02:35:00+00:00,Falcon 9 Block 5 | Starlink Group 6-62,Falcon 9,Success,2024,True
+2024-05-24 02:45:00+00:00,Falcon 9 Block 5 | Starlink Group 6-63,Falcon 9,Success,2024,True
+2024-05-28 14:24:00+00:00,Falcon 9 Block 5 | Starlink Group 6-60,Falcon 9,Success,2024,True
+2024-05-28 22:20:10+00:00,Falcon 9 Block 5 | EarthCARE,Falcon 9,Success,2024,True
+2024-06-01 02:37:00+00:00,Falcon 9 Block 5 | Starlink Group 6-64,Falcon 9,Success,2024,True
+2024-06-05 02:16:00+00:00,Falcon 9 Block 5 | Starlink Group 8-5,Falcon 9,Success,2024,True
+2024-06-06 12:50:00+00:00,Starship | Integrated Flight Test 4,Starship,Success,2024,True
+2024-06-08 01:56:00+00:00,Falcon 9 Block 5 | Starlink Group 10-1,Falcon 9,Success,2024,True
+2024-06-08 12:58:00+00:00,Falcon 9 Block 5 | Starlink Group 8-8,Falcon 9,Success,2024,True
+2024-06-19 03:40:00+00:00,Falcon 9 Block 5 | Starlink Group 9-1,Falcon 9,Success,2024,True
+2024-06-20 21:35:00+00:00,Falcon 9 Block 5 | Astra 1P/SES-24,Falcon 9,Success,2024,True
+2024-06-23 17:15:00+00:00,Falcon 9 Block 5 | Starlink Group 10-2,Falcon 9,Success,2024,True
+2024-06-24 03:47:00+00:00,Falcon 9 Block 5 | Starlink Group 9-2,Falcon 9,Success,2024,True
+2024-06-25 21:26:00+00:00,Falcon Heavy | GOES-U,Falcon Heavy,Success,2024,True
+2024-06-27 11:14:00+00:00,Falcon 9 Block 5 | Starlink Group 10-3,Falcon 9,Success,2024,True
+2024-06-29 03:14:00+00:00,Falcon 9 Block 5 | NROL-186,Falcon 9,Success,2024,True
+2024-07-03 08:55:00+00:00,Falcon 9 Block 5 | Starlink Group 8-9,Falcon 9,Success,2024,True
+2024-07-08 23:30:00+00:00,Falcon 9 Block 5 | Türksat 6A,Falcon 9,Success,2024,True
+2024-07-12 02:35:00+00:00,Falcon 9 Block 5 | Starlink Group 9-3,Falcon 9,Failure,2024,False
+2024-07-27 05:45:00+00:00,Falcon 9 Block 5 | Starlink Group 10-9,Falcon 9,Success,2024,True
+2024-07-28 05:09:00+00:00,Falcon 9 Block 5 | Starlink Group 10-4,Falcon 9,Success,2024,True
+2024-07-28 09:22:00+00:00,Falcon 9 Block 5 | Starlink Group 9-4,Falcon 9,Success,2024,True
+2024-08-02 05:01:00+00:00,Falcon 9 Block 5 | Starlink Group 10-6,Falcon 9,Success,2024,True
+2024-08-04 07:24:00+00:00,Falcon 9 Block 5 | Starlink Group 11-1,Falcon 9,Success,2024,True
+2024-08-04 15:02:53+00:00,Falcon 9 Block 5 | Cygnus CRS-2 NG-21 (S.S. Francis R. “Dick” Scobee),Falcon 9,Success,2024,True
+2024-08-10 12:50:00+00:00,Falcon 9 Block 5 | Starlink Group 8-3,Falcon 9,Success,2024,True
+2024-08-12 02:02:00+00:00,Falcon 9 Block 5 | Arctic Satellite Broadband Mission (ASBM),Falcon 9,Success,2024,True
+2024-08-12 10:37:00+00:00,Falcon 9 Block 5 | Starlink Group 10-7,Falcon 9,Success,2024,True
+2024-08-15 13:00:00+00:00,Falcon 9 Block 5 | WorldView Legion 3 & 4,Falcon 9,Success,2024,True
+2024-08-16 18:56:00+00:00,Falcon 9 Block 5 | Transporter 11 (Dedicated SSO Rideshare),Falcon 9,Success,2024,True
+2024-08-20 13:20:00+00:00,Falcon 9 Block 5 | Starlink Group 10-5,Falcon 9,Success,2024,True
+2024-08-28 07:48:00+00:00,Falcon 9 Block 5 | Starlink Group 8-6,Falcon 9,Success,2024,True
+2024-08-31 07:43:00+00:00,Falcon 9 Block 5 | Starlink Group 8-10,Falcon 9,Success,2024,True
+2024-08-31 08:48:00+00:00,Falcon 9 Block 5 | Starlink Group 9-5,Falcon 9,Success,2024,True
+2024-09-05 15:33:00+00:00,Falcon 9 Block 5 | Starlink Group 8-11,Falcon 9,Success,2024,True
+2024-09-06 03:20:00+00:00,Falcon 9 Block 5 | NROL-113,Falcon 9,Success,2024,True
+2024-09-10 09:23:49+00:00,Falcon 9 Block 5 | Polaris Dawn,Falcon 9,Success,2024,True
+2024-09-12 08:52:00+00:00,Falcon 9 Block 5 | BlueBird Block 1,Falcon 9,Success,2024,True
+2024-09-13 01:45:00+00:00,Falcon 9 Block 5 | Starlink Group 9-6,Falcon 9,Success,2024,True
+2024-09-17 22:50:49+00:00,Falcon 9 Block 5 | Galileo L13 (FOC FM26 & FM32),Falcon 9,Success,2024,True
+2024-09-20 13:50:00+00:00,Falcon 9 Block 5 | Starlink Group 9-17,Falcon 9,Success,2024,True
+2024-09-25 04:01:20+00:00,Falcon 9 Block 5 | Starlink Group 9-8,Falcon 9,Success,2024,True
+2024-09-28 17:17:21+00:00,Falcon 9 Block 5 | Crew-9,Falcon 9,Success,2024,True
+2024-10-07 14:52:11+00:00,Falcon 9 Block 5 | Hera,Falcon 9,Success,2024,True
+2024-10-13 12:25:00+00:00,Starship | Integrated Flight Test 5,Starship,Success,2024,True
+2024-10-14 16:06:00+00:00,Falcon Heavy | Europa Clipper,Falcon Heavy,Success,2024,True
+2024-10-15 06:10:00+00:00,Falcon 9 Block 5 | Starlink Group 10-10,Falcon 9,Success,2024,True
+2024-10-15 08:21:00+00:00,Falcon 9 Block 5 | Starlink Group 9-7,Falcon 9,Success,2024,True
+2024-10-18 23:31:00+00:00,Falcon 9 Block 5 | Starlink Group 8-19,Falcon 9,Success,2024,True
+2024-10-20 05:13:00+00:00,Falcon 9 Block 5 | OneWeb 20,Falcon 9,Success,2024,True
+2024-10-23 21:47:00+00:00,Falcon 9 Block 5 | Starlink Group 6-61,Falcon 9,Success,2024,True
+2024-10-24 17:14:00+00:00,Falcon 9 Block 5 | NROL-167,Falcon 9,Success,2024,True
+2024-10-26 21:47:00+00:00,Falcon 9 Block 5 | Starlink Group 10-8,Falcon 9,Success,2024,True
+2024-10-30 12:07:00+00:00,Falcon 9 Block 5 | Starlink Group 9-9,Falcon 9,Success,2024,True
+2024-10-30 21:10:00+00:00,Falcon 9 Block 5 | Starlink Group 10-13,Falcon 9,Success,2024,True
+2024-11-05 02:29:31+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-31,Falcon 9,Success,2024,True
+2024-11-07 20:19:00+00:00,Falcon 9 Block 5 | Starlink Group 6-77,Falcon 9,Success,2024,True
+2024-11-09 06:14:00+00:00,Falcon 9 Block 5 | Starlink Group 9-10,Falcon 9,Success,2024,True
+2024-11-11 17:22:00+00:00,Falcon 9 Block 5 | Koreasat 6A,Falcon 9,Success,2024,True
+2024-11-11 21:28:00+00:00,Falcon 9 Block 5 | Starlink Group 6-69,Falcon 9,Success,2024,True
+2024-11-14 05:23:00+00:00,Falcon 9 Block 5 | Starlink Group 9-11,Falcon 9,Success,2024,True
+2024-11-14 13:21:00+00:00,Falcon 9 Block 5 | Starlink Group 6-68,Falcon 9,Success,2024,True
+2024-11-17 22:28:00+00:00,Falcon 9 Block 5 | Optus-X/TD7,Falcon 9,Success,2024,True
+2024-11-18 05:53:30+00:00,Falcon 9 Block 5 | Starlink Group 9-12,Falcon 9,Success,2024,True
+2024-11-18 18:31:00+00:00,Falcon 9 Block 5 | GSAT-20 (GSAT-N2),Falcon 9,Success,2024,True
+2024-11-19 22:00:00+00:00,Starship | Integrated Flight Test 6,Starship,Success,2024,True
+2024-11-21 16:07:50+00:00,Falcon 9 Block 5 | Starlink Group 6-66,Falcon 9,Success,2024,True
+2024-11-24 05:25:30+00:00,Falcon 9 Block 5 | Starlink Group 9-13,Falcon 9,Success,2024,True
+2024-11-25 10:02:20+00:00,Falcon 9 Block 5 | Starlink Group 12-1,Falcon 9,Success,2024,True
+2024-11-27 04:41:30+00:00,Falcon 9 Block 5 | Starlink Group 6-76,Falcon 9,Success,2024,True
+2024-11-30 05:00:00+00:00,Falcon 9 Block 5 | Starlink Group 6-65,Falcon 9,Success,2024,True
+2024-11-30 08:10:00+00:00,Falcon 9 Block 5 | NROL-126,Falcon 9,Success,2024,True
+2024-12-04 10:13:10+00:00,Falcon 9 Block 5 | Starlink Group 6-70,Falcon 9,Success,2024,True
+2024-12-05 03:05:00+00:00,Falcon 9 Block 5 | Starlink Group 9-14,Falcon 9,Success,2024,True
+2024-12-05 16:10:00+00:00,Falcon 9 Block 5 | Sirius SXM-9,Falcon 9,Success,2024,True
+2024-12-08 05:12:30+00:00,Falcon 9 Block 5 | Starlink Group 12-5,Falcon 9,Success,2024,True
+2024-12-13 21:55:40+00:00,Falcon 9 Block 5 | Starlink Group 11-2,Falcon 9,Success,2024,True
+2024-12-17 00:52:00+00:00,Falcon 9 Block 5 | GPS III SV07 (RRT-1),Falcon 9,Success,2024,True
+2024-12-17 13:19:00+00:00,Falcon 9 Block 5 | NROL-149,Falcon 9,Success,2024,True
+2024-12-17 22:26:00+00:00,Falcon 9 Block 5 | O3b mPower 7 & 8,Falcon 9,Success,2024,True
+2024-12-21 11:34:24+00:00,Falcon 9 Block 5 | Bandwagon 2 (Dedicated Mid-Inclination Rideshare),Falcon 9,Success,2024,True
+2024-12-23 05:35:30+00:00,Falcon 9 Block 5 | Starlink Group 12-2,Falcon 9,Success,2024,True
+2024-12-29 01:58:30+00:00,Falcon 9 Block 5 | Starlink Group 11-3,Falcon 9,Success,2024,True
+2024-12-29 05:00:00+00:00,Falcon 9 Block 5 | Astranis: From One to Many (4x Astranis MicroGEO),Falcon 9,Success,2024,True
+2024-12-31 05:39:10+00:00,Falcon 9 Block 5 | Starlink Group 12-6,Falcon 9,Success,2024,True
+2025-01-04 01:27:00+00:00,Falcon 9 Block 5 | Thuraya 4-NGS,Falcon 9,Success,2025,True
+2025-01-06 20:43:59+00:00,Falcon 9 Block 5 | Starlink Group 6-71,Falcon 9,Success,2025,True
+2025-01-08 15:27:00+00:00,Falcon 9 Block 5 | Starlink Group 12-11,Falcon 9,Success,2025,True
+2025-01-10 03:53:49+00:00,Falcon 9 Block 5 | NROL-153,Falcon 9,Success,2025,True
+2025-01-10 19:11:20+00:00,Falcon 9 Block 5 | Starlink Group 12-12,Falcon 9,Success,2025,True
+2025-01-13 16:47:09+00:00,Falcon 9 Block 5 | Starlink Group 12-4,Falcon 9,Success,2025,True
+2025-01-14 19:09:00+00:00,Falcon 9 Block 5 | Transporter 12 (Dedicated SSO Rideshare),Falcon 9,Success,2025,True
+2025-01-15 06:11:39+00:00,Falcon 9 Block 5 | Blue Ghost Lunar Lander Mission 1 & Hakuto-R M2 “Resilience”,Falcon 9,Success,2025,True
+2025-01-16 22:37:00+00:00,Starship | Flight 7,Starship,Failure,2025,False
+2025-01-21 05:24:50+00:00,Falcon 9 Block 5 | Starlink Group 13-1,Falcon 9,Success,2025,True
+2025-01-21 15:45:50+00:00,Falcon 9 Block 5 | Starlink Group 11-8,Falcon 9,Success,2025,True
+2025-01-24 14:07:00+00:00,Falcon 9 Block 5 | Starlink Group 11-6,Falcon 9,Success,2025,True
+2025-01-27 22:05:00+00:00,Falcon 9 Block 5 | Starlink Group 12-7,Falcon 9,Success,2025,True
+2025-01-30 01:34:00+00:00,Falcon 9 Block 5 | SpainSat NG I,Falcon 9,Success,2025,True
+2025-02-01 23:02:10+00:00,Falcon 9 Block 5 | Starlink Group 11-4,Falcon 9,Success,2025,True
+2025-02-04 10:15:00+00:00,Falcon 9 Block 5 | Starlink Group 12-3,Falcon 9,Success,2025,True
+2025-02-04 23:13:00+00:00,Falcon 9 Block 5 | WorldView Legion 5 & 6,Falcon 9,Success,2025,True
+2025-02-08 19:18:30+00:00,Falcon 9 Block 5 | Starlink Group 12-9,Falcon 9,Success,2025,True
+2025-02-11 02:09:40+00:00,Falcon 9 Block 5 | Starlink Group 11-10,Falcon 9,Success,2025,True
+2025-02-11 18:53:20+00:00,Falcon 9 Block 5 | Starlink Group 12-18,Falcon 9,Success,2025,True
+2025-02-15 06:14:10+00:00,Falcon 9 Block 5 | Starlink Group 12-8,Falcon 9,Success,2025,True
+2025-02-18 23:21:50+00:00,Falcon 9 Block 5 | Starlink Group 10-12,Falcon 9,Success,2025,True
+2025-02-21 15:19:00+00:00,Falcon 9 Block 5 | Starlink Group 12-14,Falcon 9,Success,2025,True
+2025-02-23 01:38:20+00:00,Falcon 9 Block 5 | Starlink Group 15-1,Falcon 9,Success,2025,True
+2025-02-27 00:16:30+00:00,Falcon 9 Block 5 | Nova-C IM-2 & Others,Falcon 9,Success,2025,True
+2025-02-27 03:34:20+00:00,Falcon 9 Block 5 | Starlink Group 12-13,Falcon 9,Success,2025,True
+2025-03-03 02:24:00+00:00,Falcon 9 Block 5 | Starlink Group 12-20,Falcon 9,Success,2025,True
+2025-03-06 23:30:00+00:00,Starship | Flight 8,Starship,Failure,2025,False
+2025-03-12 03:10:12+00:00,Falcon 9 Block 5 | SPHEREx & PUNCH,Falcon 9,Success,2025,True
+2025-03-13 02:35:30+00:00,Falcon 9 Block 5 | Starlink Group 12-21,Falcon 9,Success,2025,True
+2025-03-14 23:03:48+00:00,Falcon 9 Block 5 | Crew-10,Falcon 9,Success,2025,True
+2025-03-15 06:43:00+00:00,Falcon 9 Block 5 | Transporter 13 (Dedicated SSO Rideshare),Falcon 9,Success,2025,True
+2025-03-15 11:35:10+00:00,Falcon 9 Block 5 | Starlink Group 12-16,Falcon 9,Success,2025,True
+2025-03-18 19:57:50+00:00,Falcon 9 Block 5 | Starlink Group 12-25,Falcon 9,Success,2025,True
+2025-03-21 06:49:00+00:00,Falcon 9 Block 5 | NROL-57,Falcon 9,Success,2025,True
+2025-03-24 17:48:00+00:00,Falcon 9 Block 5 | NROL-69,Falcon 9,Success,2025,True
+2025-03-26 22:11:40+00:00,Falcon 9 Block 5 | Starlink Group 11-7,Falcon 9,Success,2025,True
+2025-03-31 19:52:50+00:00,Falcon 9 Block 5 | Starlink Group 6-80,Falcon 9,Success,2025,True
+2025-04-01 01:46:50+00:00,Falcon 9 Block 5 | Fram2,Falcon 9,Success,2025,True
+2025-04-04 01:02:50+00:00,Falcon 9 Block 5 | Starlink Group 11-13,Falcon 9,Success,2025,True
+2025-04-06 03:07:20+00:00,Falcon 9 Block 5 | Starlink Group 6-72,Falcon 9,Success,2025,True
+2025-04-07 23:06:10+00:00,Falcon 9 Block 5 | Starlink Group 11-11,Falcon 9,Success,2025,True
+2025-04-12 12:25:00+00:00,Falcon 9 Block 5 | NROL-192,Falcon 9,Success,2025,True
+2025-04-13 00:53:30+00:00,Falcon 9 Block 5 | Starlink Group 12-17,Falcon 9,Success,2025,True
+2025-04-14 04:00:10+00:00,Falcon 9 Block 5 | Starlink Group 6-73,Falcon 9,Success,2025,True
+2025-04-20 12:29:00+00:00,Falcon 9 Block 5 | NROL-145,Falcon 9,Success,2025,True
+2025-04-21 08:15:45+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-32,Falcon 9,Success,2025,True
+2025-04-22 00:48:34+00:00,Falcon 9 Block 5 | Bandwagon 3 (Dedicated Mid-Inclination Rideshare),Falcon 9,Success,2025,True
+2025-04-25 01:52:40+00:00,Falcon 9 Block 5 | Starlink Group 6-74,Falcon 9,Success,2025,True
+2025-04-28 02:09:40+00:00,Falcon 9 Block 5 | Starlink Group 12-23,Falcon 9,Success,2025,True
+2025-04-28 20:42:30+00:00,Falcon 9 Block 5 | Starlink Group 11-9,Falcon 9,Success,2025,True
+2025-04-29 02:34:10+00:00,Falcon 9 Block 5 | Starlink Group 12-10,Falcon 9,Success,2025,True
+2025-05-02 01:51:10+00:00,Falcon 9 Block 5 | Starlink Group 6-75,Falcon 9,Success,2025,True
+2025-05-04 08:54:40+00:00,Falcon 9 Block 5 | Starlink Group 6-84,Falcon 9,Success,2025,True
+2025-05-07 01:17:20+00:00,Falcon 9 Block 5 | Starlink Group 6-93,Falcon 9,Success,2025,True
+2025-05-10 00:19:50+00:00,Falcon 9 Block 5 | Starlink Group 15-3,Falcon 9,Success,2025,True
+2025-05-10 06:28:00+00:00,Falcon 9 Block 5 | Starlink Group 6-91,Falcon 9,Success,2025,True
+2025-05-13 01:15:10+00:00,Falcon 9 Block 5 | Starlink Group 15-4,Falcon 9,Success,2025,True
+2025-05-13 05:02:20+00:00,Falcon 9 Block 5 | Starlink Group 6-83,Falcon 9,Success,2025,True
+2025-05-14 16:38:50+00:00,Falcon 9 Block 5 | Starlink Group 6-67,Falcon 9,Success,2025,True
+2025-05-16 13:43:50+00:00,Falcon 9 Block 5 | Starlink Group 15-5,Falcon 9,Success,2025,True
+2025-05-21 03:19:10+00:00,Falcon 9 Block 5 | Starlink Group 12-15,Falcon 9,Success,2025,True
+2025-05-23 22:32:20+00:00,Falcon 9 Block 5 | Starlink Group 11-16,Falcon 9,Success,2025,True
+2025-05-24 17:19:10+00:00,Falcon 9 Block 5 | Starlink Group 12-22,Falcon 9,Success,2025,True
+2025-05-27 16:57:15+00:00,Falcon 9 Block 5 | Starlink Group 17-1,Falcon 9,Success,2025,True
+2025-05-27 23:36:00+00:00,Starship | Flight 9,Starship,Failure,2025,False
+2025-05-28 13:30:00+00:00,Falcon 9 Block 5 | Starlink Group 10-32,Falcon 9,Success,2025,True
+2025-05-30 17:37:59+00:00,Falcon 9 Block 5 | GPS III SV08,Falcon 9,Success,2025,True
+2025-05-31 20:10:00+00:00,Falcon 9 Block 5 | Starlink Group 11-18,Falcon 9,Success,2025,True
+2025-06-03 04:43:40+00:00,Falcon 9 Block 5 | Starlink Group 12-19,Falcon 9,Success,2025,True
+2025-06-04 23:40:30+00:00,Falcon 9 Block 5 | Starlink Group 11-22,Falcon 9,Success,2025,True
+2025-06-07 04:54:00+00:00,Falcon 9 Block 5 | Sirius SXM-10,Falcon 9,Success,2025,True
+2025-06-08 14:20:10+00:00,Falcon 9 Block 5 | Starlink Group 15-8,Falcon 9,Success,2025,True
+2025-06-10 13:05:40+00:00,Falcon 9 Block 5 | Starlink Group 12-24,Falcon 9,Success,2025,True
+2025-06-13 01:54:50+00:00,Falcon 9 Block 5 | Starlink Group 15-6,Falcon 9,Success,2025,True
+2025-06-13 15:29:00+00:00,Falcon 9 Block 5 | Starlink Group 12-26,Falcon 9,Success,2025,True
+2025-06-17 03:36:50+00:00,Falcon 9 Block 5 | Starlink Group 15-9,Falcon 9,Success,2025,True
+2025-06-18 05:55:10+00:00,Falcon 9 Block 5 | Starlink Group 10-18,Falcon 9,Success,2025,True
+2025-06-23 05:58:30+00:00,Falcon 9 Block 5 | Starlink Group 10-23,Falcon 9,Success,2025,True
+2025-06-23 21:25:30+00:00,Falcon 9 Block 5 | Transporter 14 (Dedicated SSO Rideshare),Falcon 9,Success,2025,True
+2025-06-25 06:31:52+00:00,Falcon 9 Block 5 | Axiom Space Mission 4,Falcon 9,Success,2025,True
+2025-06-25 19:54:50+00:00,Falcon 9 Block 5 | Starlink Group 10-16,Falcon 9,Success,2025,True
+2025-06-28 04:26:00+00:00,Falcon 9 Block 5 | Starlink Group 10-34,Falcon 9,Success,2025,True
+2025-06-28 17:13:00+00:00,Falcon 9 Block 5 | Starlink Group 15-7,Falcon 9,Success,2025,True
+2025-07-01 21:04:00+00:00,Falcon 9 Block 5 | MTG-S1,Falcon 9,Success,2025,True
+2025-07-02 06:28:10+00:00,Falcon 9 Block 5 | Starlink Group 10-25,Falcon 9,Success,2025,True
+2025-07-08 08:21:00+00:00,Falcon 9 Block 5 | Starlink Group 10-28,Falcon 9,Success,2025,True
+2025-07-13 05:04:00+00:00,Falcon 9 Block 5 | Dror-1,Falcon 9,Success,2025,True
+2025-07-16 02:05:20+00:00,Falcon 9 Block 5 | Starlink Group 15-2,Falcon 9,Success,2025,True
+2025-07-16 06:30:00+00:00,Falcon 9 Block 5 | Amazon Leo (KF-01),Falcon 9,Success,2025,True
+2025-07-19 03:52:59+00:00,Falcon 9 Block 5 | Starlink Group 17-3,Falcon 9,Success,2025,True
+2025-07-22 21:12:00+00:00,Falcon 9 Block 5 | O3b mPower 9-10,Falcon 9,Success,2025,True
+2025-07-23 18:13:00+00:00,Falcon 9 Block 5 | TRACERS,Falcon 9,Success,2025,True
+2025-07-26 09:01:40+00:00,Falcon 9 Block 5 | Starlink Group 10-26,Falcon 9,Success,2025,True
+2025-07-27 04:31:09+00:00,Falcon 9 Block 5 | Starlink Group 17-2,Falcon 9,Success,2025,True
+2025-07-30 03:37:50+00:00,Falcon 9 Block 5 | Starlink Group 10-29,Falcon 9,Success,2025,True
+2025-07-31 18:35:09+00:00,Falcon 9 Block 5 | Starlink Group 13-4,Falcon 9,Success,2025,True
+2025-08-01 15:43:42+00:00,Falcon 9 Block 5 | Crew-11,Falcon 9,Success,2025,True
+2025-08-04 07:57:50+00:00,Falcon 9 Block 5 | Starlink Group 10-30,Falcon 9,Success,2025,True
+2025-08-11 12:35:00+00:00,Falcon 9 Block 5 | Amazon Leo (KF-02),Falcon 9,Success,2025,True
+2025-08-14 05:05:37+00:00,Falcon 9 Block 5 | Starlink Group 17-4,Falcon 9,Success,2025,True
+2025-08-14 12:29:30+00:00,Falcon 9 Block 5 | Starlink Group 10-20,Falcon 9,Success,2025,True
+2025-08-18 16:26:49+00:00,Falcon 9 Block 5 | Starlink Group 17-5,Falcon 9,Success,2025,True
+2025-08-22 03:50:00+00:00,Falcon 9 Block 5 | OTV-8 (X-37B) (USSF-36),Falcon 9,Success,2025,True
+2025-08-22 17:04:49+00:00,Falcon 9 Block 5 | Starlink Group 17-6,Falcon 9,Success,2025,True
+2025-08-24 06:45:36+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-33,Falcon 9,Success,2025,True
+2025-08-26 18:53:41+00:00,Falcon 9 Block 5 | NAOS,Falcon 9,Success,2025,True
+2025-08-26 23:30:00+00:00,Starship | Flight 10,Starship,Success,2025,True
+2025-08-27 11:10:40+00:00,Falcon 9 Block 5 | Starlink Group 10-56,Falcon 9,Success,2025,True
+2025-08-28 08:12:00+00:00,Falcon 9 Block 5 | Starlink Group 10-11,Falcon 9,Success,2025,True
+2025-08-30 04:59:14+00:00,Falcon 9 Block 5 | Starlink Group 17-7,Falcon 9,Success,2025,True
+2025-08-31 11:49:00+00:00,Falcon 9 Block 5 | Starlink Group 10-14,Falcon 9,Success,2025,True
+2025-09-03 03:51:26+00:00,Falcon 9 Block 5 | Starlink Group 17-8,Falcon 9,Success,2025,True
+2025-09-03 11:56:10+00:00,Falcon 9 Block 5 | Starlink Group 10-22,Falcon 9,Success,2025,True
+2025-09-05 12:32:30+00:00,Falcon 9 Block 5 | Starlink Group 10-57,Falcon 9,Success,2025,True
+2025-09-06 18:06:39+00:00,Falcon 9 Block 5 | Starlink Group 17-9,Falcon 9,Success,2025,True
+2025-09-10 14:12:11+00:00,Falcon 9 Block 5 | SDA Tranche 1 Transport Layer B,Falcon 9,Success,2025,True
+2025-09-12 01:56:00+00:00,Falcon 9 Block 5 | Nusantara Lima,Falcon 9,Success,2025,True
+2025-09-13 17:55:49+00:00,Falcon 9 Block 5 | Starlink Group 17-10,Falcon 9,Success,2025,True
+2025-09-14 22:11:48+00:00,Falcon 9 Block 5 | Cygnus CRS-2 NG-23 (S.S. William “Willie” C. McCool),Falcon 9,Success,2025,True
+2025-09-18 09:30:00+00:00,Falcon 9 Block 5 | Starlink Group 10-61,Falcon 9,Success,2025,True
+2025-09-19 16:31:39+00:00,Falcon 9 Block 5 | Starlink Group 17-12,Falcon 9,Success,2025,True
+2025-09-21 10:53:00+00:00,Falcon 9 Block 5 | Starlink Group 10-27,Falcon 9,Success,2025,True
+2025-09-22 17:38:00+00:00,Falcon 9 Block 5 | NROL-48,Falcon 9,Success,2025,True
+2025-09-24 11:30:50+00:00,Falcon 9 Block 5 | IMAP & others,Falcon 9,Success,2025,True
+2025-09-25 08:39:00+00:00,Falcon 9 Block 5 | Starlink Group 10-15,Falcon 9,Success,2025,True
+2025-09-26 04:26:29+00:00,Falcon 9 Block 5 | Starlink Group 17-11,Falcon 9,Success,2025,True
+2025-09-29 02:04:50+00:00,Falcon 9 Block 5 | Starlink Group 11-20,Falcon 9,Success,2025,True
+2025-10-03 14:06:50+00:00,Falcon 9 Block 5 | Starlink Group 11-39,Falcon 9,Success,2025,True
+2025-10-07 06:46:10+00:00,Falcon 9 Block 5 | Starlink Group 10-59,Falcon 9,Success,2025,True
+2025-10-08 03:54:00+00:00,Falcon 9 Block 5 | Starlink Group 11-17,Falcon 9,Success,2025,True
+2025-10-13 23:23:41+00:00,Starship | Flight 11,Starship,Success,2025,True
+2025-10-14 01:58:00+00:00,Falcon 9 Block 5 | Amazon Leo (KF-03),Falcon 9,Success,2025,True
+2025-10-15 23:06:06+00:00,Falcon 9 Block 5 | SDA Tranche 1 Transport Layer C,Falcon 9,Success,2025,True
+2025-10-16 09:27:10+00:00,Falcon 9 Block 5 | Starlink Group 10-52,Falcon 9,Success,2025,True
+2025-10-19 17:39:40+00:00,Falcon 9 Block 5 | Starlink Group 10-17,Falcon 9,Success,2025,True
+2025-10-19 19:24:00+00:00,Falcon 9 Block 5 | Starlink Group 11-19,Falcon 9,Success,2025,True
+2025-10-22 14:16:20+00:00,Falcon 9 Block 5 | Starlink Group 11-5,Falcon 9,Success,2025,True
+2025-10-24 01:30:00+00:00,Falcon 9 Block 5 | SpainSat NG II,Falcon 9,Success,2025,True
+2025-10-25 14:20:50+00:00,Falcon 9 Block 5 | Starlink Group 11-12,Falcon 9,Success,2025,True
+2025-10-26 15:00:40+00:00,Falcon 9 Block 5 | Starlink Group 10-21,Falcon 9,Success,2025,True
+2025-10-28 00:43:49+00:00,Falcon 9 Block 5 | Starlink Group 11-21,Falcon 9,Success,2025,True
+2025-10-29 16:35:20+00:00,Falcon 9 Block 5 | Starlink Group 10-37,Falcon 9,Success,2025,True
+2025-10-31 20:41:10+00:00,Falcon 9 Block 5 | Starlink Group 11-23,Falcon 9,Success,2025,True
+2025-11-02 05:09:59+00:00,Falcon 9 Block 5 | Bandwagon 4 (Dedicated Mid-Inclination Rideshare),Falcon 9,Success,2025,True
+2025-11-06 01:31:10+00:00,Falcon 9 Block 5 | Starlink Group 6-81,Falcon 9,Success,2025,True
+2025-11-06 21:13:50+00:00,Falcon 9 Block 5 | Starlink Group 11-14,Falcon 9,Success,2025,True
+2025-11-09 08:10:10+00:00,Falcon 9 Block 5 | Starlink Group 10-51,Falcon 9,Success,2025,True
+2025-11-11 03:21:30+00:00,Falcon 9 Block 5 | Starlink Group 6-87,Falcon 9,Success,2025,True
+2025-11-15 03:08:10+00:00,Falcon 9 Block 5 | Starlink Group 6-89,Falcon 9,Success,2025,True
+2025-11-15 06:44:20+00:00,Falcon 9 Block 5 | Starlink Group 6-85,Falcon 9,Success,2025,True
+2025-11-17 05:21:42+00:00,Falcon 9 Block 5 | Sentinel-6B,Falcon 9,Success,2025,True
+2025-11-19 00:12:20+00:00,Falcon 9 Block 5 | Starlink Group 6-94,Falcon 9,Success,2025,True
+2025-11-21 03:39:30+00:00,Falcon 9 Block 5 | Starlink Group 6-78,Falcon 9,Success,2025,True
+2025-11-22 07:53:50+00:00,Falcon 9 Block 5 | Starlink Group 6-79,Falcon 9,Success,2025,True
+2025-11-23 08:48:00+00:00,Falcon 9 Block 5 | Starlink Group 11-30,Falcon 9,Success,2025,True
+2025-11-28 18:44:30+00:00,Falcon 9 Block 5 | Transporter 15 (Dedicated SSO Rideshare),Falcon 9,Success,2025,True
+2025-12-01 07:44:10+00:00,Falcon 9 Block 5 | Starlink Group 6-86,Falcon 9,Success,2025,True
+2025-12-02 05:28:20+00:00,Falcon 9 Block 5 | Starlink Group 15-10,Falcon 9,Success,2025,True
+2025-12-02 22:18:50+00:00,Falcon 9 Block 5 | Starlink Group 6-95,Falcon 9,Success,2025,True
+2025-12-04 20:42:20+00:00,Falcon 9 Block 5 | Starlink Group 11-25,Falcon 9,Success,2025,True
+2025-12-07 17:58:30+00:00,Falcon 9 Block 5 | Starlink Group 11-15,Falcon 9,Success,2025,True
+2025-12-08 22:26:10+00:00,Falcon 9 Block 5 | Starlink Group 6-92,Falcon 9,Success,2025,True
+2025-12-09 19:16:25+00:00,Falcon 9 Block 5 | NROL-77,Falcon 9,Success,2025,True
+2025-12-10 11:40:30+00:00,Falcon 9 Block 5 | Starlink Group 15-11,Falcon 9,Success,2025,True
+2025-12-11 22:01:20+00:00,Falcon 9 Block 5 | Starlink Group 6-90,Falcon 9,Success,2025,True
+2025-12-14 05:49:00+00:00,Falcon 9 Block 5 | Starlink Group 15-12,Falcon 9,Success,2025,True
+2025-12-15 05:25:10+00:00,Falcon 9 Block 5 | Starlink Group 6-82,Falcon 9,Success,2025,True
+2025-12-17 13:42:10+00:00,Falcon 9 Block 5 | Starlink Group 6-99,Falcon 9,Success,2025,True
+2025-12-17 15:27:50+00:00,Falcon 9 Block 5 | Starlink Group 15-13,Falcon 9,Success,2025,True
+2026-01-03 02:09:16+00:00,Falcon 9 Block 5 | CSG-3,Falcon 9,Success,2026,True
+2026-01-04 06:48:10+00:00,Falcon 9 Block 5 | Starlink Group 6-88,Falcon 9,Success,2026,True
+2026-01-09 21:41:00+00:00,Falcon 9 Block 5 | Starlink Group 6-96,Falcon 9,Success,2026,True
+2026-01-11 13:44:50+00:00,Falcon 9 Block 5 | Pandora / Twilight rideshare mission,Falcon 9,Success,2026,True
+2026-01-12 21:08:20+00:00,Falcon 9 Block 5 | Starlink Group 6-97,Falcon 9,Success,2026,True
+2026-01-14 18:08:20+00:00,Falcon 9 Block 5 | Starlink Group 6-98,Falcon 9,Success,2026,True
+2026-01-17 04:39:51+00:00,Falcon 9 Block 5 | NROL-105,Falcon 9,Success,2026,True
+2026-01-18 23:31:40+00:00,Falcon 9 Block 5 | Starlink Group 6-100,Falcon 9,Success,2026,True
+2026-01-22 05:47:29+00:00,Falcon 9 Block 5 | Starlink Group 17-30,Falcon 9,Success,2026,True
+2026-01-25 17:30:39+00:00,Falcon 9 Block 5 | Starlink Group 17-20,Falcon 9,Success,2026,True
+2026-01-28 04:53:16+00:00,Falcon 9 Block 5 | GPS III SV09,Falcon 9,Success,2026,True
+2026-01-29 17:53:20+00:00,Falcon 9 Block 5 | Starlink Group 17-19,Falcon 9,Success,2026,True
+2026-01-30 07:22:00+00:00,Falcon 9 Block 5 | Starlink Group 6-101,Falcon 9,Success,2026,True
+2026-02-02 15:47:11+00:00,Falcon 9 Block 5 | Starlink Group 17-32,Falcon 9,Success,2026,True
+2026-02-07 20:58:09+00:00,Falcon 9 Block 5 | Starlink Group 17-33,Falcon 9,Success,2026,True
+2026-02-11 17:11:29+00:00,Falcon 9 Block 5 | Starlink Group 17-34,Falcon 9,Success,2026,True
+2026-02-13 10:15:56+00:00,Falcon 9 Block 5 | Crew-12,Falcon 9,Success,2026,True
+2026-02-15 01:59:59+00:00,Falcon 9 Block 5 | Starlink Group 17-13,Falcon 9,Success,2026,True
+2026-02-16 07:59:40+00:00,Falcon 9 Block 5 | Starlink Group 6-103,Falcon 9,Success,2026,True
+2026-02-20 01:41:40+00:00,Falcon 9 Block 5 | Starlink Group 10-36,Falcon 9,Success,2026,True
+2026-02-21 09:04:19+00:00,Falcon 9 Block 5 | Starlink Group 17-25,Falcon 9,Success,2026,True
+2026-02-22 03:47:10+00:00,Falcon 9 Block 5 | Starlink Group 6-104,Falcon 9,Success,2026,True
+2026-02-24 23:04:10+00:00,Falcon 9 Block 5 | Starlink Group 6-110,Falcon 9,Success,2026,True
+2026-02-25 14:17:49+00:00,Falcon 9 Block 5 | Starlink Group 17-26,Falcon 9,Success,2026,True
+2026-02-27 12:16:10+00:00,Falcon 9 Block 5 | Starlink Group 6-108,Falcon 9,Success,2026,True
+2026-03-01 10:10:39+00:00,Falcon 9 Block 5 | Starlink Group 17-23,Falcon 9,Success,2026,True
+2026-03-02 02:56:40+00:00,Falcon 9 Block 5 | Starlink Group 10-41,Falcon 9,Success,2026,True
+2026-03-04 10:52:20+00:00,Falcon 9 Block 5 | Starlink Group 10-40,Falcon 9,Success,2026,True
+2026-03-08 11:00:19+00:00,Falcon 9 Block 5 | Starlink Group 17-18,Falcon 9,Success,2026,True
+2026-03-10 04:19:00+00:00,Falcon 9 Block 5 | EchoStar 25,Falcon 9,Success,2026,True
+2026-03-13 14:57:59+00:00,Falcon 9 Block 5 | Starlink Group 17-31,Falcon 9,Success,2026,True
+2026-03-14 12:37:10+00:00,Falcon 9 Block 5 | Starlink Group 10-48,Falcon 9,Success,2026,True
+2026-03-17 05:19:09+00:00,Falcon 9 Block 5 | Starlink Group 17-24,Falcon 9,Success,2026,True
+2026-03-17 13:27:34+00:00,Falcon 9 Block 5 | Starlink Group 10-46,Falcon 9,Success,2026,True
+2026-03-19 14:20:10+00:00,Falcon 9 Block 5 | Starlink Group 10-33,Falcon 9,Success,2026,True
+2026-03-20 21:51:49+00:00,Falcon 9 Block 5 | Starlink Group 17-15,Falcon 9,Success,2026,True
+2026-03-22 14:47:00+00:00,Falcon 9 Block 5 | Starlink Group 10-62,Falcon 9,Success,2026,True
+2026-03-26 23:03:19+00:00,Falcon 9 Block 5 | Starlink Group 17-17,Falcon 9,Success,2026,True
+2026-03-30 11:02:00+00:00,Falcon 9 Block 5 | Transporter 16 (Dedicated SSO Rideshare),Falcon 9,Success,2026,True
+2026-03-30 21:15:00+00:00,Falcon 9 Block 5 | Starlink Group 10-44,Falcon 9,Success,2026,True
+2026-04-02 11:55:10+00:00,Falcon 9 Block 5 | Starlink Group 10-58,Falcon 9,Success,2026,True
+2026-04-07 02:50:39+00:00,Falcon 9 Block 5 | Starlink Group 17-35,Falcon 9,Success,2026,True
+2026-04-11 05:04:19+00:00,Falcon 9 Block 5 | Starlink Group 17-21,Falcon 9,Success,2026,True
+2026-04-11 11:41:21+00:00,Falcon 9 Block 5 | Cygnus CRS-2 NG-24 (S.S. Steven R. Nagel),Falcon 9,Success,2026,True
+2026-04-14 09:33:10+00:00,Falcon 9 Block 5 | Starlink Group 10-24,Falcon 9,Success,2026,True
+2026-04-15 04:29:49+00:00,Falcon 9 Block 5 | Starlink Group 17-27,Falcon 9,Success,2026,True
+2026-04-19 16:03:09+00:00,Falcon 9 Block 5 | Starlink Group 17-22,Falcon 9,Success,2026,True
+2026-04-21 06:53:25+00:00,Falcon 9 Block 5 | GPS III SV10,Falcon 9,Success,2026,True
+2026-04-23 03:23:09+00:00,Falcon 9 Block 5 | Starlink Group 17-14,Falcon 9,Success,2026,True
+2026-04-26 14:37:09+00:00,Falcon 9 Block 5 | Starlink Group 17-16,Falcon 9,Success,2026,True
+2026-04-29 14:13:00+00:00,Falcon Heavy | ViaSat-3 F3 (ViaSat-3 Asia-Pacific),Falcon Heavy,Success,2026,True
+2026-04-30 02:42:49+00:00,Falcon 9 Block 5 | Starlink Group 17-36,Falcon 9,Success,2026,True
+2026-05-01 18:06:10+00:00,Falcon 9 Block 5 | Starlink Group 10-38,Falcon 9,Success,2026,True
+2026-05-03 07:00:00+00:00,Falcon 9 Block 5 | CAS500-2 & Others,Falcon 9,Success,2026,True
+2026-05-06 03:59:19+00:00,Falcon 9 Block 5 | Starlink Group 17-29,Falcon 9,Success,2026,True
+2026-05-12 02:13:50+00:00,Falcon 9 Block 5 | NROL-172,Falcon 9,Success,2026,True
+2026-05-15 22:05:41+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-34,Falcon 9,Success,2026,True
+2026-05-20 02:46:19+00:00,Falcon 9 Block 5 | Starlink Group 17-42,Falcon 9,Success,2026,True
+2026-05-21 10:04:20+00:00,Falcon 9 Block 5 | Starlink Group 10-31,Falcon 9,Success,2026,True
+2026-05-22 22:30:24+00:00,Starship | Flight 12,Starship,Success,2026,True
+2026-05-25 11:48:04+00:00,Falcon 9 Block 5 | Starlink Group 10-47,Falcon 9,Success,2026,True
+2026-05-26 14:50:34+00:00,Falcon 9 Block 5 | Starlink Group 17-37,Falcon 9,Success,2026,True
+2026-05-29 12:57:15+00:00,Falcon 9 Block 5 | Starlink Group 10-53,Falcon 9,Success,2026,True
+2026-05-30 15:25:10+00:00,Falcon 9 Block 5 | Starlink Group 17-41,Falcon 9,Success,2026,True
+2026-06-03 15:40:39+00:00,Falcon 9 Block 5 | Starlink Group 17-47,Falcon 9,Success,2026,True
+2026-06-04 10:26:30+00:00,Falcon 9 Block 5 | Starlink Group 10-43,Falcon 9,Success,2026,True
+2026-06-07 04:24:45+00:00,Falcon 9 Block 5 | Starlink Group 17-43,Falcon 9,Success,2026,True
+2026-06-08 10:13:50+00:00,Falcon 9 Block 5 | Starlink Group 10-35,Falcon 9,Success,2026,True
+2026-06-11 15:05:59+00:00,Falcon 9 Block 5 | Starlink Group 17-44,Falcon 9,Success,2026,True
+2026-06-12 12:37:00+00:00,Falcon 9 Block 5 | Starlink Group 10-54,Falcon 9,Success,2026,True
+2026-06-15 15:34:35+00:00,Falcon 9 Block 5 | Starlink Group 17-54,Falcon 9,Success,2026,True
+2026-06-17 06:39:00+00:00,Falcon 9 Block 5 | BlueBird 8-10 (Block 2 #3-5),Falcon 9,Success,2026,True
+2026-06-19 08:50:45+00:00,Falcon 9 Block 5 | NROL-179,Falcon 9,Success,2026,True
+2026-06-21 16:39:06+00:00,Falcon 9 Block 5 | Starlink Group 17-28,Falcon 9,Success,2026,True
+2026-06-23 10:53:00+00:00,Falcon 9 Block 5 | Project Starfall Demonstration Mission,Falcon 9,Success,2026,True
+2026-06-25 03:30:38+00:00,Falcon 9 Block 5 | Starlink Group 17-45,Falcon 9,Success,2026,True
+2026-06-28 16:09:18+00:00,Falcon 9 Block 5 | Starlink Group 17-40,Falcon 9,Success,2026,True
+2026-06-29 02:25:00+00:00,Falcon 9 Block 5 | Sirius SXM-11,Falcon 9,Success,2026,True
+2026-07-02 02:58:19+00:00,Falcon 9 Block 5 | Starlink Group 17-46,Falcon 9,Success,2026,True
+2026-07-05 10:50:00+00:00,Falcon 9 Block 5 | Starlink Group 10-50,Falcon 9,Success,2026,True
+2026-07-07 07:12:00+00:00,Falcon 9 Block 5 | Transporter 17 (Dedicated SSO Rideshare),Falcon 9,Success,2026,True
+2026-07-09 09:25:43+00:00,Falcon 9 Block 5 | Starlink Group 10-42,Falcon 9,Success,2026,True
+2026-07-11 03:01:57+00:00,Falcon 9 Block 5 | Starlink Group 17-48,Falcon 9,Success,2026,True
+2026-07-14 01:28:17+00:00,Falcon 9 Block 5 | Starlink Group 15-14,Falcon 9,Success,2026,True
+2026-07-14 09:10:12+00:00,Falcon 9 Block 5 | Starlink Group 10-45,Falcon 9,Success,2026,True
+2026-07-16 20:32:36+00:00,Falcon 9 Block 5 | SDA Tranche 1 Transport Layer E,Falcon 9,Success,2026,True
+2026-07-21 14:49:34+00:00,Falcon 9 Block 5 | Starlink Group 17-39,Falcon 9,Success,2026,True
+2026-07-21 21:15:00+00:00,Falcon 9 Block 5 | MRV-1,Falcon 9,Success,2026,True
+2026-07-24 22:51:00+00:00,Starship | Flight 13,Starship,Success,2026,True
+2026-07-25 15:51:55+00:00,Falcon 9 Block 5 | Starlink Group 17-51,Falcon 9,Success,2026,True
+2026-07-30 07:10:19+00:00,Falcon 9 Block 5 | NROL-95,Falcon 9,Success,2026,True
+2026-08-01 03:08:43+00:00,Falcon 9 Block 5 | Starlink Group 17-52,Falcon 9,Success,2026,True
+2026-08-04 17:05:03+00:00,Falcon 9 Block 5 | Starlink Group 17-53,Falcon 9,Success,2026,True
+2026-08-05 07:49:00+00:00,Falcon 9 Block 5 | BlueBird 11-13 (Block 2 #6-8),Falcon 9,Success,2026,True
+2026-08-08 16:35:02+00:00,Falcon 9 Block 5 | Starlink Group 17-38,Falcon 9,Success,2026,True
+2026-08-11 15:58:26+00:00,Falcon 9 Block 5 | Starlink Group 10-19,Falcon 9,Success,2026,True
+2026-08-12 04:46:47+00:00,Falcon 9 Block 5 | Starlink Group 17-49,Falcon 9,Success,2026,True
+2026-08-16 01:12:14+00:00,Falcon 9 Block 5 | Globalstar 2-R Mission 1 (x 8),Falcon 9,Success,2026,True
+2026-08-16 01:50:45+00:00,Falcon 9 Block 5 | USSF-366,Falcon 9,Success,2026,True
+2026-08-19 04:01:07+00:00,Falcon 9 Block 5 | Starlink Group 17-50,Falcon 9,Success,2026,True
+2026-08-21 15:14:22+00:00,Falcon 9 Block 5 | Starlink Group 10-39,Falcon 9,Success,2026,True
+2026-08-22 07:25:16+00:00,Falcon 9 Block 5 | Starlink Group 15-20,Falcon 9,Success,2026,True
+2026-08-25 09:33:38+00:00,Falcon 9 Block 5 | Starlink Group 10-49,Falcon 9,Success,2026,True
+2026-08-26 09:35:11+00:00,Falcon 9 Block 5 | Starlink Group 15-22,Falcon 9,Success,2026,True
+2026-08-30 11:26:04+00:00,Falcon Heavy | Nancy Grace Roman Space Telescope,Falcon Heavy,Success,2026,True
+2026-09-02 08:42:12+00:00,Falcon 9 Block 5 | Starlink Group 15-23,Falcon 9,Success,2026,True
+2026-09-06 14:26:54+00:00,Falcon 9 Block 5 | Starlink Group 15-24,Falcon 9,Success,2026,True
+2026-09-10 15:42:30+00:00,Falcon 9 Block 5 | USSF-153,Falcon 9,Success,2026,True
+2026-09-13 18:49:00+00:00,Falcon 9 Block 5 | O3b mPower 11-13,Falcon 9,Success,2026,True
+2026-09-17 01:07:56+00:00,Falcon 9 Block 5 | USSF-259,Falcon 9,Success,2026,True
+2026-09-20 01:47:00+00:00,Falcon 9 Block 5 | Starlink Group 15-27,Falcon 9,Success,2026,True
+2026-09-26 14:00:54+00:00,Falcon 9 Block 5 | USSF-385,Falcon 9,Success,2026,True
+2026-09-28 12:48:59+00:00,Starship | Starlink Group 31-1 (Starship Flight 14),Starship,Success,2026,True
+2026-10-01 15:10:06+00:00,Falcon 9 Block 5 | Crew-13,Falcon 9,Success,2026,True
+2026-10-01 18:32:00+00:00,Falcon 9 Block 5 | Transporter 18 (Dedicated SSO Rideshare),Falcon 9,Success,2026,True
+2026-10-02 03:54:00+00:00,Falcon Heavy | NROL-97,Falcon Heavy,Success,2026,True
+2026-10-10 07:39:44+00:00,Falcon 9 Block 5 | SDA Tranche 1 Transport Layer A,Falcon 9,Success,2026,True
+2026-10-13 00:28:11+00:00,Falcon 9 Block 5 | Starlink Group 15-25,Falcon 9,Success,2026,True
+2026-10-13 10:33:44+00:00,Falcon 9 Block 5 | Dragon CRS-2 SpX-35,Falcon 9,Success,2026,True
+2026-10-16 00:01:05+00:00,Falcon 9 Block 5 | USSF-481,Falcon 9,Success,2026,True
+2026-10-20 11:04:00+00:00,Falcon 9 Block 5 | Bandwagon 5 (Dedicated Mid-Inclination Rideshare),Falcon 9,Success,2026,True
+2026-10-23 22:48:44+00:00,Falcon 9 Block 5 | Starlink Group 15-15,Falcon 9,Success,2026,True
+2026-10-27 07:25:51+00:00,Falcon 9 Block 5 | Starlink Group 15-16,Falcon 9,Success,2026,True
+2026-10-31 04:04:34+00:00,Falcon 9 Block 5 | Starlink Group 15-18,Falcon 9,Success,2026,True
+2026-11-07 00:48:42+00:00,Falcon 9 Block 5 | USSF-432,Falcon 9,Success,2026,True
+2026-11-12 04:36:30+00:00,Falcon 9 Block 5 | USSF-627,Falcon 9,Success,2026,True
+2026-11-13 22:47:36+00:00,Starship | Starlink Group 31-2 (Starship Flight 15),Starship,Success,2026,True
+2026-11-21 04:20:35+00:00,Falcon 9 Block 5 | USSF-317,Falcon 9,Success,2026,True
+2026-11-22 12:23:56+00:00,Falcon 9 Block 5 | NROL-136,Falcon 9,Success,2026,True

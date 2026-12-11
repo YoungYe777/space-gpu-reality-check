@@ -1,0 +1,42 @@
+/* Print style for report.html -> report.pdf (US Letter). */
+@page {
+  size: Letter;
+  margin: 1.6cm 1.75cm 1.7cm 1.75cm;
+  @bottom-center { content: counter(page); font-size: 8.5pt; color: #52514e; }
+}
+html { font-size: 10pt; }
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.36;
+  color: #0b0b0b;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+h1 { font-size: 18pt; line-height: 1.2; margin: 0 0 5pt 0; }
+h2 { font-size: 13pt; margin: 13pt 0 4pt 0; padding-bottom: 2pt; border-bottom: 1px solid #c3c2b7; break-after: avoid; }
+h3 { font-size: 11pt; margin: 9pt 0 3pt 0; break-after: avoid; }
+p { margin: 0 0 6pt 0; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 6pt 0; padding-left: 15pt; }
+li { margin-bottom: 2pt; }
+a { color: #1c5cab; text-decoration: none; }
+code { font-family: Menlo, Consolas, monospace; font-size: 8.3pt; background: #f4f3ef; padding: 0 1.5pt; border-radius: 2pt; }
+pre { background: #f4f3ef; padding: 5pt 7pt; border-radius: 3pt; break-inside: avoid; margin: 0 0 6pt 0; }
+pre code { background: none; padding: 0; font-size: 8.2pt; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 4pt 0; font-size: 8.4pt; line-height: 1.28; }
+tr { break-inside: avoid; }
+table:not(:has(tbody tr:nth-child(9))) { break-inside: avoid; }   /* keep tables of up to 8 rows on one page */
+thead { display: table-header-group; }
+th, td { border-bottom: 1px solid #e1e0d9; padding: 1.8pt 4pt; vertical-align: top; }
+th { border-bottom: 1.5px solid #898781; text-align: left; }
+img { display: block; width: 66%; max-width: 100%; margin: 4pt auto 2pt auto; break-inside: avoid; }
+img[alt="Correlation between sites"] { width: 47%; }
+img[alt="The Streamlit app"] { width: 76%; }
+img[alt="Open-Meteo against NASA POWER"] { width: 62%; }
+img[alt="Month by site heatmap"] { width: 60%; }
+img[alt="Predicted against actual"] { width: 74%; }
+img[alt="Model comparison and bootstrap"] { width: 70%; }
+img[alt="Worst week and longest low-sun streak"] { width: 70%; }
+p:has(> img) { break-after: avoid; margin-bottom: 1pt; }
+p > em:only-child { color: #52514e; font-size: 8.8pt; }
+h2:last-of-type + ul { font-size: 8.8pt; line-height: 1.3; }   /* the reference list */

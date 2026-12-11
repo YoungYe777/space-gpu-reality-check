@@ -1,0 +1,17 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# local tool settings
+.claude/
+.streamlit/
+
+# locations typed into the app are cached here; the 11 project sites are committed
+data/raw/solar_custom_*.json
+
+# intermediate file of report/make_pdf.sh
+report/report.html

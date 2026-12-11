@@ -1,0 +1,14 @@
+# Minimum versions: the set the project was developed with on Python 3.9.
+# The project was also run from scratch on Python 3.12 with the newest releases
+# (pandas 3.1, numpy 2.5, torch 2.15, streamlit 1.68) and gave the same results.
+# `uv sync` installs the exact versions recorded in uv.lock instead.
+requests>=2.32.5
+pandas>=2.3.3
+numpy>=2.0.2
+matplotlib>=3.9.4
+streamlit>=1.50.0
+pytest>=8.4.2
+torch>=2.8.0        # optional: only src/torch_models.py needs it; everything else runs without it
+jupyter>=1.1.1      # for notebooks/demo.ipynb
+ipykernel>=6.31.0
+ipywidgets>=8.1.9

@@ -1,0 +1,4 @@
+model,label,rmse,mae
+persistence,"Persistence (same day, previous year)",1.421876230418362,0.9531505202503834
+linear,Linear model (nn.Linear),0.8815512287461669,0.6782458642413304
+mlp,"MLP (one hidden layer, 16 units)",0.36820012134946906,0.2669729090947868
